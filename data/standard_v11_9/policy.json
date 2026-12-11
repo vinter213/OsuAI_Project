@@ -1,0 +1,2613 @@
+{
+  "version": 1,
+  "updates": 2634,
+  "skipped": 6058,
+  "types": {
+    "circle": {
+      "mean": [
+        0.5610499399203209,
+        0.5981049880571732,
+        0.7890775987936468
+      ],
+      "n": 912,
+      "baseline": 0.173157512388034,
+      "score_sum": -207.60000000000002,
+      "contexts": {
+        "relaxed": {
+          "offset": [
+            0.11222549295751315,
+            0.06984168929986811,
+            0.1185867314179929
+          ],
+          "n": 623
+        },
+        "fast": {
+          "offset": [
+            -0.1031510693120232,
+            0.014606760335018596,
+            0.030498191821563624
+          ],
+          "n": 289
+        }
+      }
+    },
+    "slider": {
+      "mean": [
+        0.1898986085548413,
+        0.14138302198969227,
+        0.6660363530513609
+      ],
+      "n": 1657,
+      "baseline": -0.22765308922882294,
+      "score_sum": 261.8499999999998,
+      "contexts": {
+        "fast": {
+          "offset": [
+            -0.08919109248999406,
+            -0.012075126341153713,
+            0.1631865129717901
+          ],
+          "n": 699
+        },
+        "relaxed": {
+          "offset": [
+            -0.08364880436694569,
+            -0.06209467184589528,
+            -0.13122722837755796
+          ],
+          "n": 958
+        }
+      }
+    },
+    "spinner": {
+      "mean": [
+        0.8320660884478349,
+        0.534911595713681,
+        0.7322042127600051
+      ],
+      "n": 65,
+      "baseline": 0.651409630691554,
+      "score_sum": 33.75000000000001,
+      "contexts": {
+        "relaxed": {
+          "offset": [
+            0.1307237871603972,
+            0.033372857464362325,
+            0.050236123792045256
+          ],
+          "n": 55
+        },
+        "fast": {
+          "offset": [
+            0.0799649089888811,
+            0.002073864916388654,
+            0.0033557566517659833
+          ],
+          "n": 10
+        }
+      }
+    }
+  },
+  "recent": [
+    {
+      "type": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.922,
+        "lead_ms": 38.793,
+        "head_radius": 1.132
+      },
+      "before": {
+        "gain": 0.985,
+        "lead_ms": 39.583,
+        "head_radius": 1.041
+      },
+      "after": {
+        "gain": 0.982,
+        "lead_ms": 39.647,
+        "head_radius": 1.042
+      }
+    },
+    {
+      "type": "circle",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.629,
+        "click_ms": 27.529,
+        "aim_radius": 1.01
+      },
+      "before": {
+        "gain": 2.612,
+        "click_ms": 40.492,
+        "aim_radius": 0.989
+      },
+      "after": {
+        "gain": 2.617,
+        "click_ms": 40.11,
+        "aim_radius": 0.989
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "300",
+      "reward": 1.0,
+      "action": {
+        "gain": 1.0,
+        "lead_ms": 46.241,
+        "head_radius": 1.017
+      },
+      "before": {
+        "gain": 0.982,
+        "lead_ms": 39.647,
+        "head_radius": 1.042
+      },
+      "after": {
+        "gain": 0.954,
+        "lead_ms": 41.35,
+        "head_radius": 1.076
+      }
+    },
+    {
+      "type": "circle",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 2.702,
+        "click_ms": 35.486,
+        "aim_radius": 1.042
+      },
+      "before": {
+        "gain": 2.617,
+        "click_ms": 40.11,
+        "aim_radius": 0.989
+      },
+      "after": {
+        "gain": 2.507,
+        "click_ms": 42.122,
+        "aim_radius": 0.965
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.024,
+        "lead_ms": 37.92,
+        "head_radius": 1.017
+      },
+      "before": {
+        "gain": 0.954,
+        "lead_ms": 41.35,
+        "head_radius": 1.076
+      },
+      "after": {
+        "gain": 0.949,
+        "lead_ms": 42.488,
+        "head_radius": 1.071
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.895,
+        "lead_ms": 41.369,
+        "head_radius": 1.026
+      },
+      "before": {
+        "gain": 0.949,
+        "lead_ms": 42.488,
+        "head_radius": 1.071
+      },
+      "after": {
+        "gain": 0.959,
+        "lead_ms": 43.33,
+        "head_radius": 1.065
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "300",
+      "reward": 1.0,
+      "action": {
+        "gain": 0.852,
+        "lead_ms": 43.394,
+        "head_radius": 0.983
+      },
+      "before": {
+        "gain": 0.959,
+        "lead_ms": 43.33,
+        "head_radius": 1.065
+      },
+      "after": {
+        "gain": 0.849,
+        "lead_ms": 38.698,
+        "head_radius": 1.084
+      }
+    },
+    {
+      "type": "circle",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.044,
+        "click_ms": 41.154,
+        "aim_radius": 0.936
+      },
+      "before": {
+        "gain": 2.507,
+        "click_ms": 42.122,
+        "aim_radius": 0.965
+      },
+      "after": {
+        "gain": 2.465,
+        "click_ms": 42.335,
+        "aim_radius": 0.959
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "300",
+      "reward": 1.0,
+      "action": {
+        "gain": 0.673,
+        "lead_ms": 46.763,
+        "head_radius": 0.96
+      },
+      "before": {
+        "gain": 0.849,
+        "lead_ms": 38.698,
+        "head_radius": 1.084
+      },
+      "after": {
+        "gain": 0.74,
+        "lead_ms": 42.006,
+        "head_radius": 1.054
+      }
+    },
+    {
+      "type": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.707,
+        "click_ms": 49.812,
+        "aim_radius": 0.992
+      },
+      "before": {
+        "gain": 2.465,
+        "click_ms": 42.335,
+        "aim_radius": 0.959
+      },
+      "after": {
+        "gain": 2.468,
+        "click_ms": 42.813,
+        "aim_radius": 0.955
+      }
+    },
+    {
+      "type": "slider",
+      "context": "fast",
+      "judgement": "300",
+      "reward": 1.0,
+      "action": {
+        "gain": 0.65,
+        "lead_ms": 45.068,
+        "head_radius": 1.167
+      },
+      "before": {
+        "gain": 0.74,
+        "lead_ms": 42.006,
+        "head_radius": 1.054
+      },
+      "after": {
+        "gain": 0.728,
+        "lead_ms": 44.643,
+        "head_radius": 1.057
+      }
+    },
+    {
+      "type": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.584,
+        "lead_ms": 51.856,
+        "head_radius": 1.125
+      },
+      "before": {
+        "gain": 0.728,
+        "lead_ms": 44.643,
+        "head_radius": 1.057
+      },
+      "after": {
+        "gain": 0.761,
+        "lead_ms": 42.875,
+        "head_radius": 1.07
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.598,
+        "lead_ms": 51.375,
+        "head_radius": 0.89
+      },
+      "before": {
+        "gain": 0.761,
+        "lead_ms": 42.875,
+        "head_radius": 1.07
+      },
+      "after": {
+        "gain": 0.795,
+        "lead_ms": 42.15,
+        "head_radius": 1.09
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "300",
+      "reward": 1.0,
+      "action": {
+        "gain": 0.744,
+        "lead_ms": 48.216,
+        "head_radius": 1.087
+      },
+      "before": {
+        "gain": 0.795,
+        "lead_ms": 42.15,
+        "head_radius": 1.09
+      },
+      "after": {
+        "gain": 0.772,
+        "lead_ms": 42.569,
+        "head_radius": 1.125
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.762,
+        "lead_ms": 52.225,
+        "head_radius": 1.039
+      },
+      "before": {
+        "gain": 0.772,
+        "lead_ms": 42.569,
+        "head_radius": 1.125
+      },
+      "after": {
+        "gain": 0.765,
+        "lead_ms": 41.35,
+        "head_radius": 1.124
+      }
+    },
+    {
+      "type": "slider",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.584,
+        "lead_ms": 44.965,
+        "head_radius": 1.19
+      },
+      "before": {
+        "gain": 0.765,
+        "lead_ms": 41.35,
+        "head_radius": 1.124
+      },
+      "after": {
+        "gain": 0.874,
+        "lead_ms": 36.719,
+        "head_radius": 1.159
+      }
+    },
+    {
+      "type": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.015,
+        "lead_ms": 48.578,
+        "head_radius": 1.218
+      },
+      "before": {
+        "gain": 0.874,
+        "lead_ms": 36.719,
+        "head_radius": 1.159
+      },
+      "after": {
+        "gain": 0.843,
+        "lead_ms": 34.683,
+        "head_radius": 1.169
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.907,
+        "lead_ms": 36.855,
+        "head_radius": 1.116
+      },
+      "before": {
+        "gain": 0.843,
+        "lead_ms": 34.683,
+        "head_radius": 1.169
+      },
+      "after": {
+        "gain": 0.828,
+        "lead_ms": 35.154,
+        "head_radius": 1.164
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.936,
+        "lead_ms": 38.576,
+        "head_radius": 1.098
+      },
+      "before": {
+        "gain": 0.828,
+        "lead_ms": 35.154,
+        "head_radius": 1.164
+      },
+      "after": {
+        "gain": 0.807,
+        "lead_ms": 35.445,
+        "head_radius": 1.161
+      }
+    },
+    {
+      "type": "slider",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.85,
+        "lead_ms": 33.07,
+        "head_radius": 1.312
+      },
+      "before": {
+        "gain": 0.807,
+        "lead_ms": 35.445,
+        "head_radius": 1.161
+      },
+      "after": {
+        "gain": 0.698,
+        "lead_ms": 36.881,
+        "head_radius": 1.127
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.69,
+        "lead_ms": 50.482,
+        "head_radius": 1.006
+      },
+      "before": {
+        "gain": 0.698,
+        "lead_ms": 36.881,
+        "head_radius": 1.127
+      },
+      "after": {
+        "gain": 0.68,
+        "lead_ms": 32.25,
+        "head_radius": 1.148
+      }
+    },
+    {
+      "type": "slider",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.735,
+        "lead_ms": 40.766,
+        "head_radius": 1.32
+      },
+      "before": {
+        "gain": 0.68,
+        "lead_ms": 32.25,
+        "head_radius": 1.148
+      },
+      "after": {
+        "gain": 0.663,
+        "lead_ms": 27.619,
+        "head_radius": 1.114
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.705,
+        "lead_ms": 34.102,
+        "head_radius": 1.065
+      },
+      "before": {
+        "gain": 0.663,
+        "lead_ms": 27.619,
+        "head_radius": 1.114
+      },
+      "after": {
+        "gain": 0.663,
+        "lead_ms": 26.456,
+        "head_radius": 1.098
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.67,
+        "lead_ms": 36.849,
+        "head_radius": 0.997
+      },
+      "before": {
+        "gain": 0.663,
+        "lead_ms": 26.456,
+        "head_radius": 1.098
+      },
+      "after": {
+        "gain": 0.663,
+        "lead_ms": 21.825,
+        "head_radius": 1.123
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.66,
+        "lead_ms": 28.286,
+        "head_radius": 1.019
+      },
+      "before": {
+        "gain": 0.663,
+        "lead_ms": 21.825,
+        "head_radius": 1.123
+      },
+      "after": {
+        "gain": 0.663,
+        "lead_ms": 23.049,
+        "head_radius": 1.116
+      }
+    },
+    {
+      "type": "slider",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.688,
+        "lead_ms": 23.125,
+        "head_radius": 1.264
+      },
+      "before": {
+        "gain": 0.663,
+        "lead_ms": 23.049,
+        "head_radius": 1.116
+      },
+      "after": {
+        "gain": 0.663,
+        "lead_ms": 18.418,
+        "head_radius": 1.082
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.731,
+        "lead_ms": 10.833,
+        "head_radius": 1.046
+      },
+      "before": {
+        "gain": 0.663,
+        "lead_ms": 18.418,
+        "head_radius": 1.082
+      },
+      "after": {
+        "gain": 0.663,
+        "lead_ms": 21.031,
+        "head_radius": 1.07
+      }
+    },
+    {
+      "type": "slider",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.892,
+        "lead_ms": 7.92,
+        "head_radius": 1.119
+      },
+      "before": {
+        "gain": 0.663,
+        "lead_ms": 21.031,
+        "head_radius": 1.07
+      },
+      "after": {
+        "gain": 0.663,
+        "lead_ms": 25.663,
+        "head_radius": 1.104
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.584,
+        "lead_ms": 33.358,
+        "head_radius": 1.026
+      },
+      "before": {
+        "gain": 0.663,
+        "lead_ms": 25.663,
+        "head_radius": 1.104
+      },
+      "after": {
+        "gain": 0.772,
+        "lead_ms": 21.031,
+        "head_radius": 1.095
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.584,
+        "lead_ms": 26.247,
+        "head_radius": 1.057
+      },
+      "before": {
+        "gain": 0.772,
+        "lead_ms": 21.031,
+        "head_radius": 1.095
+      },
+      "after": {
+        "gain": 0.882,
+        "lead_ms": 16.4,
+        "head_radius": 1.061
+      }
+    },
+    {
+      "type": "slider",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.652,
+        "lead_ms": 19.307,
+        "head_radius": 1.221
+      },
+      "before": {
+        "gain": 0.882,
+        "lead_ms": 16.4,
+        "head_radius": 1.061
+      },
+      "after": {
+        "gain": 0.93,
+        "lead_ms": 11.769,
+        "head_radius": 1.027
+      }
+    },
+    {
+      "type": "slider",
+      "context": "fast",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.597,
+        "lead_ms": 13.698,
+        "head_radius": 1.139
+      },
+      "before": {
+        "gain": 0.93,
+        "lead_ms": 11.769,
+        "head_radius": 1.027
+      },
+      "after": {
+        "gain": 0.914,
+        "lead_ms": 12.4,
+        "head_radius": 1.029
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.854,
+        "lead_ms": 7.999,
+        "head_radius": 0.942
+      },
+      "before": {
+        "gain": 0.914,
+        "lead_ms": 12.4,
+        "head_radius": 1.029
+      },
+      "after": {
+        "gain": 0.908,
+        "lead_ms": 11.951,
+        "head_radius": 1.03
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 1.156,
+        "lead_ms": 18.563,
+        "head_radius": 0.954
+      },
+      "before": {
+        "gain": 0.908,
+        "lead_ms": 11.951,
+        "head_radius": 1.03
+      },
+      "after": {
+        "gain": 0.93,
+        "lead_ms": 12.529,
+        "head_radius": 1.032
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 1.121,
+        "lead_ms": 15.063,
+        "head_radius": 0.902
+      },
+      "before": {
+        "gain": 0.93,
+        "lead_ms": 12.529,
+        "head_radius": 1.032
+      },
+      "after": {
+        "gain": 0.821,
+        "lead_ms": 9.819,
+        "head_radius": 1.066
+      }
+    },
+    {
+      "type": "circle",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 2.766,
+        "click_ms": 43.32,
+        "aim_radius": 0.926
+      },
+      "before": {
+        "gain": 2.468,
+        "click_ms": 42.813,
+        "aim_radius": 0.955
+      },
+      "after": {
+        "gain": 2.373,
+        "click_ms": 44.038,
+        "aim_radius": 0.979
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.723,
+        "lead_ms": 2.757,
+        "head_radius": 0.997
+      },
+      "before": {
+        "gain": 0.821,
+        "lead_ms": 9.819,
+        "head_radius": 1.066
+      },
+      "after": {
+        "gain": 0.81,
+        "lead_ms": 8.784,
+        "head_radius": 1.069
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.584,
+        "lead_ms": 9.018,
+        "head_radius": 0.969
+      },
+      "before": {
+        "gain": 0.81,
+        "lead_ms": 8.784,
+        "head_radius": 1.069
+      },
+      "after": {
+        "gain": 0.7,
+        "lead_ms": 8.588,
+        "head_radius": 1.061
+      }
+    },
+    {
+      "type": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.766,
+        "click_ms": 45.557,
+        "aim_radius": 1.013
+      },
+      "before": {
+        "gain": 2.373,
+        "click_ms": 44.038,
+        "aim_radius": 0.979
+      },
+      "after": {
+        "gain": 2.396,
+        "click_ms": 43.687,
+        "aim_radius": 0.978
+      }
+    },
+    {
+      "type": "circle",
+      "context": "relaxed",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 2.766,
+        "click_ms": 48.608,
+        "aim_radius": 1.042
+      },
+      "before": {
+        "gain": 2.396,
+        "click_ms": 43.687,
+        "aim_radius": 0.978
+      },
+      "after": {
+        "gain": 2.286,
+        "click_ms": 42.312,
+        "aim_radius": 0.953
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.584,
+        "lead_ms": 16.869,
+        "head_radius": 1.023
+      },
+      "before": {
+        "gain": 0.7,
+        "lead_ms": 8.588,
+        "head_radius": 1.061
+      },
+      "after": {
+        "gain": 0.81,
+        "lead_ms": 4.75,
+        "head_radius": 1.027
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.584,
+        "lead_ms": 9.835,
+        "head_radius": 0.991
+      },
+      "before": {
+        "gain": 0.81,
+        "lead_ms": 4.75,
+        "head_radius": 1.027
+      },
+      "after": {
+        "gain": 0.756,
+        "lead_ms": 5.139,
+        "head_radius": 1.03
+      }
+    },
+    {
+      "type": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.486,
+        "click_ms": 41.822,
+        "aim_radius": 0.992
+      },
+      "before": {
+        "gain": 2.286,
+        "click_ms": 42.312,
+        "aim_radius": 0.953
+      },
+      "after": {
+        "gain": 2.258,
+        "click_ms": 41.452,
+        "aim_radius": 0.948
+      }
+    },
+    {
+      "type": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.687,
+        "click_ms": 42.136,
+        "aim_radius": 0.989
+      },
+      "before": {
+        "gain": 2.258,
+        "click_ms": 41.452,
+        "aim_radius": 0.948
+      },
+      "after": {
+        "gain": 2.28,
+        "click_ms": 40.939,
+        "aim_radius": 0.944
+      }
+    },
+    {
+      "type": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.585,
+        "click_ms": 44.316,
+        "aim_radius": 0.99
+      },
+      "before": {
+        "gain": 2.28,
+        "click_ms": 40.939,
+        "aim_radius": 0.944
+      },
+      "after": {
+        "gain": 2.276,
+        "click_ms": 41.001,
+        "aim_radius": 0.941
+      }
+    },
+    {
+      "type": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.679,
+        "click_ms": 37.79,
+        "aim_radius": 1.042
+      },
+      "before": {
+        "gain": 2.276,
+        "click_ms": 41.001,
+        "aim_radius": 0.941
+      },
+      "after": {
+        "gain": 2.29,
+        "click_ms": 39.876,
+        "aim_radius": 0.954
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.895,
+        "lead_ms": 1.425,
+        "head_radius": 0.911
+      },
+      "before": {
+        "gain": 0.756,
+        "lead_ms": 5.139,
+        "head_radius": 1.03
+      },
+      "after": {
+        "gain": 0.866,
+        "lead_ms": 4.75,
+        "head_radius": 1.014
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.843,
+        "lead_ms": 4.132,
+        "head_radius": 0.88
+      },
+      "before": {
+        "gain": 0.866,
+        "lead_ms": 4.75,
+        "head_radius": 1.014
+      },
+      "after": {
+        "gain": 0.865,
+        "lead_ms": 4.75,
+        "head_radius": 1.01
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.919,
+        "lead_ms": 11.204,
+        "head_radius": 0.892
+      },
+      "before": {
+        "gain": 0.865,
+        "lead_ms": 4.75,
+        "head_radius": 1.01
+      },
+      "after": {
+        "gain": 0.915,
+        "lead_ms": 9.381,
+        "head_radius": 0.998
+      }
+    },
+    {
+      "type": "circle",
+      "context": "relaxed",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 2.766,
+        "click_ms": 30.307,
+        "aim_radius": 1.021
+      },
+      "before": {
+        "gain": 2.29,
+        "click_ms": 39.876,
+        "aim_radius": 0.954
+      },
+      "after": {
+        "gain": 2.18,
+        "click_ms": 44.751,
+        "aim_radius": 0.948
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.726,
+        "lead_ms": 3.196,
+        "head_radius": 0.85
+      },
+      "before": {
+        "gain": 0.915,
+        "lead_ms": 9.381,
+        "head_radius": 0.998
+      },
+      "after": {
+        "gain": 0.902,
+        "lead_ms": 9.121,
+        "head_radius": 0.995
+      }
+    },
+    {
+      "type": "circle",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 2.392,
+        "click_ms": 56.143,
+        "aim_radius": 1.024
+      },
+      "before": {
+        "gain": 2.18,
+        "click_ms": 44.751,
+        "aim_radius": 0.948
+      },
+      "after": {
+        "gain": 2.201,
+        "click_ms": 42.976,
+        "aim_radius": 0.944
+      }
+    },
+    {
+      "type": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.326,
+        "click_ms": 56.203,
+        "aim_radius": 1.03
+      },
+      "before": {
+        "gain": 2.201,
+        "click_ms": 42.976,
+        "aim_radius": 0.944
+      },
+      "after": {
+        "gain": 2.154,
+        "click_ms": 45.527,
+        "aim_radius": 0.951
+      }
+    },
+    {
+      "type": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.535,
+        "click_ms": 55.202,
+        "aim_radius": 0.999
+      },
+      "before": {
+        "gain": 2.154,
+        "click_ms": 45.527,
+        "aim_radius": 0.951
+      },
+      "after": {
+        "gain": 2.178,
+        "click_ms": 46.814,
+        "aim_radius": 0.947
+      }
+    },
+    {
+      "type": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.325,
+        "click_ms": 63.64,
+        "aim_radius": 1.04
+      },
+      "before": {
+        "gain": 2.178,
+        "click_ms": 46.814,
+        "aim_radius": 0.947
+      },
+      "after": {
+        "gain": 2.143,
+        "click_ms": 49.623,
+        "aim_radius": 0.955
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.799,
+        "lead_ms": 13.656,
+        "head_radius": 0.814
+      },
+      "before": {
+        "gain": 0.902,
+        "lead_ms": 9.121,
+        "head_radius": 0.995
+      },
+      "after": {
+        "gain": 0.895,
+        "lead_ms": 9.558,
+        "head_radius": 0.991
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 1.026,
+        "lead_ms": 6.538,
+        "head_radius": 0.912
+      },
+      "before": {
+        "gain": 0.895,
+        "lead_ms": 9.558,
+        "head_radius": 0.991
+      },
+      "after": {
+        "gain": 0.903,
+        "lead_ms": 9.513,
+        "head_radius": 0.993
+      }
+    },
+    {
+      "type": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.646,
+        "lead_ms": 21.267,
+        "head_radius": 1.101
+      },
+      "before": {
+        "gain": 0.903,
+        "lead_ms": 9.513,
+        "head_radius": 0.993
+      },
+      "after": {
+        "gain": 0.853,
+        "lead_ms": 14.144,
+        "head_radius": 1.003
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.779,
+        "lead_ms": 16.832,
+        "head_radius": 0.918
+      },
+      "before": {
+        "gain": 0.853,
+        "lead_ms": 14.144,
+        "head_radius": 1.003
+      },
+      "after": {
+        "gain": 0.807,
+        "lead_ms": 17.313,
+        "head_radius": 1.02
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.618,
+        "lead_ms": 16.102,
+        "head_radius": 0.875
+      },
+      "before": {
+        "gain": 0.807,
+        "lead_ms": 17.313,
+        "head_radius": 1.02
+      },
+      "after": {
+        "gain": 0.704,
+        "lead_ms": 17.312,
+        "head_radius": 0.996
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.686,
+        "lead_ms": 15.546,
+        "head_radius": 0.848
+      },
+      "before": {
+        "gain": 0.704,
+        "lead_ms": 17.312,
+        "head_radius": 0.996
+      },
+      "after": {
+        "gain": 0.717,
+        "lead_ms": 16.998,
+        "head_radius": 0.977
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.84,
+        "lead_ms": 18.154,
+        "head_radius": 0.803
+      },
+      "before": {
+        "gain": 0.717,
+        "lead_ms": 16.998,
+        "head_radius": 0.977
+      },
+      "after": {
+        "gain": 0.701,
+        "lead_ms": 16.767,
+        "head_radius": 0.982
+      }
+    },
+    {
+      "type": "slider",
+      "context": "fast",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.786,
+        "lead_ms": 13.373,
+        "head_radius": 1.098
+      },
+      "before": {
+        "gain": 0.701,
+        "lead_ms": 16.767,
+        "head_radius": 0.982
+      },
+      "after": {
+        "gain": 0.691,
+        "lead_ms": 16.842,
+        "head_radius": 0.98
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.639,
+        "lead_ms": 14.56,
+        "head_radius": 0.862
+      },
+      "before": {
+        "gain": 0.691,
+        "lead_ms": 16.842,
+        "head_radius": 0.98
+      },
+      "after": {
+        "gain": 0.693,
+        "lead_ms": 16.916,
+        "head_radius": 0.98
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.584,
+        "lead_ms": 5.393,
+        "head_radius": 0.851
+      },
+      "before": {
+        "gain": 0.693,
+        "lead_ms": 16.916,
+        "head_radius": 0.98
+      },
+      "after": {
+        "gain": 0.663,
+        "lead_ms": 12.285,
+        "head_radius": 0.974
+      }
+    },
+    {
+      "type": "circle",
+      "context": "fast",
+      "judgement": "300",
+      "reward": 1.0,
+      "action": {
+        "gain": 1.791,
+        "click_ms": 50.027,
+        "aim_radius": 0.962
+      },
+      "before": {
+        "gain": 2.143,
+        "click_ms": 49.623,
+        "aim_radius": 0.955
+      },
+      "after": {
+        "gain": 2.033,
+        "click_ms": 53.098,
+        "aim_radius": 0.947
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.592,
+        "lead_ms": 1.425,
+        "head_radius": 0.894
+      },
+      "before": {
+        "gain": 0.663,
+        "lead_ms": 12.285,
+        "head_radius": 0.974
+      },
+      "after": {
+        "gain": 0.663,
+        "lead_ms": 7.653,
+        "head_radius": 0.995
+      }
+    },
+    {
+      "type": "slider",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.772,
+        "lead_ms": 1.425,
+        "head_radius": 1.071
+      },
+      "before": {
+        "gain": 0.663,
+        "lead_ms": 7.653,
+        "head_radius": 0.995
+      },
+      "after": {
+        "gain": 0.663,
+        "lead_ms": 12.285,
+        "head_radius": 1.023
+      }
+    },
+    {
+      "type": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.794,
+        "lead_ms": 7.183,
+        "head_radius": 1.147
+      },
+      "before": {
+        "gain": 0.663,
+        "lead_ms": 12.285,
+        "head_radius": 1.023
+      },
+      "after": {
+        "gain": 0.738,
+        "lead_ms": 9.924,
+        "head_radius": 1.034
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.592,
+        "lead_ms": 9.475,
+        "head_radius": 1.006
+      },
+      "before": {
+        "gain": 0.738,
+        "lead_ms": 9.924,
+        "head_radius": 1.034
+      },
+      "after": {
+        "gain": 0.7,
+        "lead_ms": 12.076,
+        "head_radius": 1.068
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.616,
+        "lead_ms": 1.425,
+        "head_radius": 0.945
+      },
+      "before": {
+        "gain": 0.7,
+        "lead_ms": 12.076,
+        "head_radius": 1.068
+      },
+      "after": {
+        "gain": 0.706,
+        "lead_ms": 13.033,
+        "head_radius": 1.07
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.605,
+        "lead_ms": 11.387,
+        "head_radius": 0.965
+      },
+      "before": {
+        "gain": 0.706,
+        "lead_ms": 13.033,
+        "head_radius": 1.07
+      },
+      "after": {
+        "gain": 0.712,
+        "lead_ms": 12.833,
+        "head_radius": 1.071
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.722,
+        "lead_ms": 5.626,
+        "head_radius": 0.935
+      },
+      "before": {
+        "gain": 0.712,
+        "lead_ms": 12.833,
+        "head_radius": 1.071
+      },
+      "after": {
+        "gain": 0.663,
+        "lead_ms": 17.464,
+        "head_radius": 1.105
+      }
+    },
+    {
+      "type": "slider",
+      "context": "fast",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.738,
+        "lead_ms": 9.431,
+        "head_radius": 1.218
+      },
+      "before": {
+        "gain": 0.663,
+        "lead_ms": 17.464,
+        "head_radius": 1.105
+      },
+      "after": {
+        "gain": 0.663,
+        "lead_ms": 17.588,
+        "head_radius": 1.105
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.628,
+        "lead_ms": 15.542,
+        "head_radius": 1.056
+      },
+      "before": {
+        "gain": 0.663,
+        "lead_ms": 17.588,
+        "head_radius": 1.105
+      },
+      "after": {
+        "gain": 0.663,
+        "lead_ms": 17.59,
+        "head_radius": 1.104
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.611,
+        "lead_ms": 17.684,
+        "head_radius": 1.016
+      },
+      "before": {
+        "gain": 0.663,
+        "lead_ms": 17.59,
+        "head_radius": 1.104
+      },
+      "after": {
+        "gain": 0.664,
+        "lead_ms": 17.555,
+        "head_radius": 1.104
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.584,
+        "lead_ms": 16.261,
+        "head_radius": 1.034
+      },
+      "before": {
+        "gain": 0.664,
+        "lead_ms": 17.555,
+        "head_radius": 1.104
+      },
+      "after": {
+        "gain": 0.663,
+        "lead_ms": 17.955,
+        "head_radius": 1.116
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.796,
+        "lead_ms": 17.198,
+        "head_radius": 1.091
+      },
+      "before": {
+        "gain": 0.663,
+        "lead_ms": 17.955,
+        "head_radius": 1.116
+      },
+      "after": {
+        "gain": 0.663,
+        "lead_ms": 17.899,
+        "head_radius": 1.113
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.757,
+        "lead_ms": 9.296,
+        "head_radius": 1.045
+      },
+      "before": {
+        "gain": 0.663,
+        "lead_ms": 17.899,
+        "head_radius": 1.113
+      },
+      "after": {
+        "gain": 0.663,
+        "lead_ms": 22.531,
+        "head_radius": 1.086
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.584,
+        "lead_ms": 28.251,
+        "head_radius": 1.03
+      },
+      "before": {
+        "gain": 0.663,
+        "lead_ms": 22.531,
+        "head_radius": 1.086
+      },
+      "after": {
+        "gain": 0.663,
+        "lead_ms": 22.728,
+        "head_radius": 1.087
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.745,
+        "lead_ms": 24.647,
+        "head_radius": 0.998
+      },
+      "before": {
+        "gain": 0.663,
+        "lead_ms": 22.728,
+        "head_radius": 1.087
+      },
+      "after": {
+        "gain": 0.665,
+        "lead_ms": 22.795,
+        "head_radius": 1.088
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.584,
+        "lead_ms": 28.758,
+        "head_radius": 1.009
+      },
+      "before": {
+        "gain": 0.665,
+        "lead_ms": 22.795,
+        "head_radius": 1.088
+      },
+      "after": {
+        "gain": 0.663,
+        "lead_ms": 22.974,
+        "head_radius": 1.088
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.716,
+        "lead_ms": 27.662,
+        "head_radius": 1.004
+      },
+      "before": {
+        "gain": 0.663,
+        "lead_ms": 22.974,
+        "head_radius": 1.088
+      },
+      "after": {
+        "gain": 0.663,
+        "lead_ms": 18.343,
+        "head_radius": 1.074
+      }
+    },
+    {
+      "type": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.584,
+        "lead_ms": 26.013,
+        "head_radius": 1.153
+      },
+      "before": {
+        "gain": 0.663,
+        "lead_ms": 18.343,
+        "head_radius": 1.074
+      },
+      "after": {
+        "gain": 0.663,
+        "lead_ms": 22.974,
+        "head_radius": 1.052
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.67,
+        "lead_ms": 25.337,
+        "head_radius": 0.978
+      },
+      "before": {
+        "gain": 0.663,
+        "lead_ms": 22.974,
+        "head_radius": 1.052
+      },
+      "after": {
+        "gain": 0.663,
+        "lead_ms": 23.223,
+        "head_radius": 1.054
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.681,
+        "lead_ms": 22.81,
+        "head_radius": 0.977
+      },
+      "before": {
+        "gain": 0.663,
+        "lead_ms": 23.223,
+        "head_radius": 1.054
+      },
+      "after": {
+        "gain": 0.663,
+        "lead_ms": 21.708,
+        "head_radius": 1.024
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.626,
+        "lead_ms": 8.579,
+        "head_radius": 0.939
+      },
+      "before": {
+        "gain": 0.663,
+        "lead_ms": 21.708,
+        "head_radius": 1.024
+      },
+      "after": {
+        "gain": 0.663,
+        "lead_ms": 20.231,
+        "head_radius": 1.028
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.629,
+        "lead_ms": 14.502,
+        "head_radius": 0.884
+      },
+      "before": {
+        "gain": 0.663,
+        "lead_ms": 20.231,
+        "head_radius": 1.028
+      },
+      "after": {
+        "gain": 0.663,
+        "lead_ms": 17.885,
+        "head_radius": 1.001
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.669,
+        "lead_ms": 18.708,
+        "head_radius": 0.923
+      },
+      "before": {
+        "gain": 0.663,
+        "lead_ms": 17.885,
+        "head_radius": 1.001
+      },
+      "after": {
+        "gain": 0.667,
+        "lead_ms": 20.856,
+        "head_radius": 1.029
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.596,
+        "lead_ms": 28.817,
+        "head_radius": 0.844
+      },
+      "before": {
+        "gain": 0.667,
+        "lead_ms": 20.856,
+        "head_radius": 1.029
+      },
+      "after": {
+        "gain": 0.753,
+        "lead_ms": 16.225,
+        "head_radius": 1.063
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.905,
+        "lead_ms": 8.372,
+        "head_radius": 1.011
+      },
+      "before": {
+        "gain": 0.753,
+        "lead_ms": 16.225,
+        "head_radius": 1.063
+      },
+      "after": {
+        "gain": 0.782,
+        "lead_ms": 15.771,
+        "head_radius": 1.068
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.79,
+        "lead_ms": 17.501,
+        "head_radius": 0.978
+      },
+      "before": {
+        "gain": 0.782,
+        "lead_ms": 15.771,
+        "head_radius": 1.068
+      },
+      "after": {
+        "gain": 0.795,
+        "lead_ms": 16.405,
+        "head_radius": 1.069
+      }
+    },
+    {
+      "type": "circle",
+      "context": "fast",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 1.988,
+        "click_ms": 37.934,
+        "aim_radius": 0.965
+      },
+      "before": {
+        "gain": 2.033,
+        "click_ms": 53.098,
+        "aim_radius": 0.947
+      },
+      "after": {
+        "gain": 1.983,
+        "click_ms": 57.954,
+        "aim_radius": 0.945
+      }
+    },
+    {
+      "type": "slider",
+      "context": "fast",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.698,
+        "lead_ms": 9.417,
+        "head_radius": 1.178
+      },
+      "before": {
+        "gain": 0.795,
+        "lead_ms": 16.405,
+        "head_radius": 1.069
+      },
+      "after": {
+        "gain": 0.799,
+        "lead_ms": 15.707,
+        "head_radius": 1.07
+      }
+    },
+    {
+      "type": "slider",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.635,
+        "lead_ms": 14.672,
+        "head_radius": 1.162
+      },
+      "before": {
+        "gain": 0.799,
+        "lead_ms": 15.707,
+        "head_radius": 1.07
+      },
+      "after": {
+        "gain": 0.832,
+        "lead_ms": 16.483,
+        "head_radius": 1.08
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.584,
+        "lead_ms": 9.828,
+        "head_radius": 0.995
+      },
+      "before": {
+        "gain": 0.832,
+        "lead_ms": 16.483,
+        "head_radius": 1.08
+      },
+      "after": {
+        "gain": 0.939,
+        "lead_ms": 19.695,
+        "head_radius": 1.07
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.79,
+        "lead_ms": 23.618,
+        "head_radius": 0.957
+      },
+      "before": {
+        "gain": 0.939,
+        "lead_ms": 19.695,
+        "head_radius": 1.07
+      },
+      "after": {
+        "gain": 0.951,
+        "lead_ms": 24.326,
+        "head_radius": 1.057
+      }
+    },
+    {
+      "type": "circle",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.676,
+        "click_ms": 60.494,
+        "aim_radius": 0.944
+      },
+      "before": {
+        "gain": 1.983,
+        "click_ms": 57.954,
+        "aim_radius": 0.945
+      },
+      "after": {
+        "gain": 1.965,
+        "click_ms": 58.36,
+        "aim_radius": 0.943
+      }
+    },
+    {
+      "type": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.318,
+        "click_ms": 57.973,
+        "aim_radius": 1.027
+      },
+      "before": {
+        "gain": 1.965,
+        "click_ms": 58.36,
+        "aim_radius": 0.943
+      },
+      "after": {
+        "gain": 1.977,
+        "click_ms": 57.319,
+        "aim_radius": 0.946
+      }
+    },
+    {
+      "type": "slider",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.584,
+        "lead_ms": 31.876,
+        "head_radius": 1.23
+      },
+      "before": {
+        "gain": 0.951,
+        "lead_ms": 24.326,
+        "head_radius": 1.057
+      },
+      "after": {
+        "gain": 1.06,
+        "lead_ms": 19.695,
+        "head_radius": 1.023
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.823,
+        "lead_ms": 18.221,
+        "head_radius": 0.893
+      },
+      "before": {
+        "gain": 1.06,
+        "lead_ms": 19.695,
+        "head_radius": 1.023
+      },
+      "after": {
+        "gain": 0.991,
+        "lead_ms": 19.511,
+        "head_radius": 0.999
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.776,
+        "lead_ms": 13.461,
+        "head_radius": 0.88
+      },
+      "before": {
+        "gain": 0.991,
+        "lead_ms": 19.511,
+        "head_radius": 0.999
+      },
+      "after": {
+        "gain": 0.963,
+        "lead_ms": 15.599,
+        "head_radius": 0.992
+      }
+    },
+    {
+      "type": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.954,
+        "lead_ms": 9.6,
+        "head_radius": 1.082
+      },
+      "before": {
+        "gain": 0.963,
+        "lead_ms": 15.599,
+        "head_radius": 0.992
+      },
+      "after": {
+        "gain": 1.073,
+        "lead_ms": 12.246,
+        "head_radius": 0.989
+      }
+    },
+    {
+      "type": "circle",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.758,
+        "click_ms": 58.946,
+        "aim_radius": 0.951
+      },
+      "before": {
+        "gain": 1.977,
+        "click_ms": 57.319,
+        "aim_radius": 0.946
+      },
+      "after": {
+        "gain": 1.976,
+        "click_ms": 57.517,
+        "aim_radius": 0.945
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.805,
+        "lead_ms": 8.354,
+        "head_radius": 0.853
+      },
+      "before": {
+        "gain": 1.073,
+        "lead_ms": 12.246,
+        "head_radius": 0.989
+      },
+      "after": {
+        "gain": 1.017,
+        "lead_ms": 11.322,
+        "head_radius": 0.972
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.692,
+        "lead_ms": 1.425,
+        "head_radius": 0.844
+      },
+      "before": {
+        "gain": 1.017,
+        "lead_ms": 11.322,
+        "head_radius": 0.972
+      },
+      "after": {
+        "gain": 0.938,
+        "lead_ms": 6.691,
+        "head_radius": 0.966
+      }
+    },
+    {
+      "type": "circle",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.668,
+        "click_ms": 69.719,
+        "aim_radius": 0.961
+      },
+      "before": {
+        "gain": 1.976,
+        "click_ms": 57.517,
+        "aim_radius": 0.945
+      },
+      "after": {
+        "gain": 1.962,
+        "click_ms": 59.232,
+        "aim_radius": 0.946
+      }
+    },
+    {
+      "type": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.787,
+        "lead_ms": 1.425,
+        "head_radius": 1.053
+      },
+      "before": {
+        "gain": 0.938,
+        "lead_ms": 6.691,
+        "head_radius": 0.966
+      },
+      "after": {
+        "gain": 0.948,
+        "lead_ms": 4.75,
+        "head_radius": 0.962
+      }
+    },
+    {
+      "type": "circle",
+      "context": "relaxed",
+      "judgement": "300",
+      "reward": 1.0,
+      "action": {
+        "gain": 2.156,
+        "click_ms": 68.646,
+        "aim_radius": 0.995
+      },
+      "before": {
+        "gain": 1.962,
+        "click_ms": 59.232,
+        "aim_radius": 0.946
+      },
+      "after": {
+        "gain": 1.862,
+        "click_ms": 63.396,
+        "aim_radius": 0.929
+      }
+    },
+    {
+      "type": "circle",
+      "context": "fast",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 1.761,
+        "click_ms": 61.153,
+        "aim_radius": 0.903
+      },
+      "before": {
+        "gain": 1.862,
+        "click_ms": 63.396,
+        "aim_radius": 0.929
+      },
+      "after": {
+        "gain": 1.812,
+        "click_ms": 64.81,
+        "aim_radius": 0.945
+      }
+    },
+    {
+      "type": "slider",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.584,
+        "lead_ms": 1.648,
+        "head_radius": 1.098
+      },
+      "before": {
+        "gain": 0.948,
+        "lead_ms": 4.75,
+        "head_radius": 0.962
+      },
+      "after": {
+        "gain": 1.057,
+        "lead_ms": 8.922,
+        "head_radius": 0.928
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.746,
+        "lead_ms": 12.716,
+        "head_radius": 0.814
+      },
+      "before": {
+        "gain": 1.057,
+        "lead_ms": 8.922,
+        "head_radius": 0.928
+      },
+      "after": {
+        "gain": 1.153,
+        "lead_ms": 4.75,
+        "head_radius": 0.92
+      }
+    },
+    {
+      "type": "slider",
+      "context": "fast",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.954,
+        "lead_ms": 6.292,
+        "head_radius": 1.044
+      },
+      "before": {
+        "gain": 1.153,
+        "lead_ms": 4.75,
+        "head_radius": 0.92
+      },
+      "after": {
+        "gain": 1.143,
+        "lead_ms": 4.965,
+        "head_radius": 0.926
+      }
+    },
+    {
+      "type": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.979,
+        "lead_ms": 5.147,
+        "head_radius": 1.043
+      },
+      "before": {
+        "gain": 1.143,
+        "lead_ms": 4.965,
+        "head_radius": 0.926
+      },
+      "after": {
+        "gain": 1.117,
+        "lead_ms": 5.265,
+        "head_radius": 0.952
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.885,
+        "lead_ms": 2.341,
+        "head_radius": 0.926
+      },
+      "before": {
+        "gain": 1.117,
+        "lead_ms": 5.265,
+        "head_radius": 0.952
+      },
+      "after": {
+        "gain": 1.097,
+        "lead_ms": 4.75,
+        "head_radius": 0.986
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.824,
+        "lead_ms": 1.425,
+        "head_radius": 0.914
+      },
+      "before": {
+        "gain": 1.097,
+        "lead_ms": 4.75,
+        "head_radius": 0.986
+      },
+      "after": {
+        "gain": 1.055,
+        "lead_ms": 4.75,
+        "head_radius": 1.013
+      }
+    },
+    {
+      "type": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.723,
+        "lead_ms": 9.268,
+        "head_radius": 1.168
+      },
+      "before": {
+        "gain": 1.055,
+        "lead_ms": 4.75,
+        "head_radius": 1.013
+      },
+      "after": {
+        "gain": 0.945,
+        "lead_ms": 7.587,
+        "head_radius": 1.047
+      }
+    },
+    {
+      "type": "slider",
+      "context": "relaxed",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.584,
+        "lead_ms": 1.567,
+        "head_radius": 0.907
+      },
+      "before": {
+        "gain": 0.945,
+        "lead_ms": 7.587,
+        "head_radius": 1.047
+      },
+      "after": {
+        "gain": 1.055,
+        "lead_ms": 11.923,
+        "head_radius": 1.081
+      }
+    },
+    {
+      "type": "slider",
+      "context": "fast",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.94,
+        "lead_ms": 4.913,
+        "head_radius": 1.204
+      },
+      "before": {
+        "gain": 1.055,
+        "lead_ms": 11.923,
+        "head_radius": 1.081
+      },
+      "after": {
+        "gain": 1.058,
+        "lead_ms": 11.67,
+        "head_radius": 1.082
+      }
+    },
+    {
+      "type": "slider",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.947,
+        "lead_ms": 8.564,
+        "head_radius": 1.133
+      },
+      "before": {
+        "gain": 1.058,
+        "lead_ms": 11.67,
+        "head_radius": 1.082
+      },
+      "after": {
+        "gain": 0.977,
+        "lead_ms": 13.431,
+        "head_radius": 1.116
+      }
+    }
+  ]
+}

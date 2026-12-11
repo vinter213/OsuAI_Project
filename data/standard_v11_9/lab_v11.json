@@ -1,0 +1,8223 @@
+{
+  "maps": {
+    "0e9e3b02e5298728cc82b24f": {
+      "finished": 4,
+      "best": 0.4258474576271186,
+      "bad": 0,
+      "rollbacks": 0
+    },
+    "3b0c1bd8391b02d475dd29be": {
+      "finished": 1,
+      "best": -0.07763928234183191,
+      "bad": 0,
+      "rollbacks": 0
+    },
+    "a1c28acadc3e95c60f57fde2": {
+      "finished": 4,
+      "best": -0.04836638338054769,
+      "bad": 0,
+      "rollbacks": 0
+    },
+    "dd37ef2bd4190b1706e98d2e": {
+      "finished": 1,
+      "best": -0.07954337899543379,
+      "bad": 0,
+      "rollbacks": 0
+    },
+    "166228a9309164499f6050b5": {
+      "finished": 13,
+      "best": -0.07817351598173516,
+      "bad": 0,
+      "rollbacks": 0
+    },
+    "b545d791762373f51255f1cb": {
+      "finished": 1,
+      "best": -0.058310502283105026,
+      "bad": 0,
+      "rollbacks": 0
+    },
+    "f546999b03fcd9505376cd4f": {
+      "finished": 1,
+      "best": -0.08,
+      "bad": 0,
+      "rollbacks": 0
+    },
+    "05ab9f420be737cb59770a7b": {
+      "finished": 6,
+      "best": -0.07509306260575296,
+      "bad": 0,
+      "rollbacks": 0
+    },
+    "d9efa0217706397e1a831640": {
+      "finished": 1,
+      "best": -0.05538256819693946,
+      "bad": 0,
+      "rollbacks": 0
+    },
+    "41785f6cf034f1f309de2725": {
+      "finished": 7,
+      "best": 0.05373253493013973,
+      "bad": 1,
+      "rollbacks": 0
+    },
+    "005dbc79f56ad173c9a0cb65": {
+      "finished": 6,
+      "best": -0.06749320282762371,
+      "bad": 0,
+      "rollbacks": 0
+    },
+    "5bf50339837d6c7e543da391": {
+      "finished": 1,
+      "best": -0.0743342776203966,
+      "bad": 0,
+      "rollbacks": 0
+    },
+    "f26e401935cec061ed3f25cf": {
+      "finished": 0,
+      "best": null,
+      "bad": 0,
+      "rollbacks": 0
+    },
+    "c3bb955bb6ee02c843111e4b": {
+      "finished": 1,
+      "best": -0.08,
+      "bad": 0,
+      "rollbacks": 0
+    },
+    "ebf3dfed2e15d2b2cbec2274": {
+      "finished": 25,
+      "best": 0.34448069603045134,
+      "bad": 0,
+      "rollbacks": 0
+    },
+    "850b65fe665d723794a79a44": {
+      "finished": 1,
+      "best": -0.08,
+      "bad": 0,
+      "rollbacks": 0
+    },
+    "878b994a5c177a778b5ce4c9": {
+      "finished": 33,
+      "best": -0.028630136986301374,
+      "bad": 0,
+      "rollbacks": 0
+    },
+    "078fe42551dd2a24b568cf8d": {
+      "finished": 1,
+      "best": -0.04610169491525424,
+      "bad": 0,
+      "rollbacks": 0
+    },
+    "4d23a3d7b739fdd2c68043dd": {
+      "finished": 1,
+      "best": 0.6666666666666666,
+      "bad": 0,
+      "rollbacks": 0
+    },
+    "051a84cbd9bd6abf3919cb86": {
+      "finished": 1,
+      "best": 0.5591168091168092,
+      "bad": 0,
+      "rollbacks": 0
+    },
+    "4ed4ddd83d019f05e16b4d51": {
+      "finished": 1,
+      "best": -0.07597855227882037,
+      "bad": 0,
+      "rollbacks": 0
+    },
+    "d38a168e033c1b44cb1a401d": {
+      "finished": 6,
+      "best": 0.0683467381590706,
+      "bad": 0,
+      "rollbacks": 0
+    },
+    "dbfae6fefbb73c1b037eb2dc": {
+      "finished": 0,
+      "best": null,
+      "bad": 0,
+      "rollbacks": 0
+    },
+    "10e77d29e0a5d2b2c0d69404": {
+      "finished": 8,
+      "best": 0.031111111111111103,
+      "bad": 1,
+      "rollbacks": 0
+    },
+    "4f5830d6194e3f49cee7297b": {
+      "finished": 0,
+      "best": null,
+      "bad": 0,
+      "rollbacks": 0
+    },
+    "ed8d5acc81ebfbc0645124f2": {
+      "finished": 1,
+      "best": -0.07391568883094307,
+      "bad": 0,
+      "rollbacks": 0
+    },
+    "e425472f19a03ad311154527": {
+      "finished": 2,
+      "best": -0.054793568013907,
+      "bad": 0,
+      "rollbacks": 0
+    },
+    "a9a8ca77632052851a4931a9": {
+      "finished": 4,
+      "best": -0.07170896785109983,
+      "bad": 0,
+      "rollbacks": 0
+    },
+    "4b2b2b3e50b365e529791f58": {
+      "finished": 1,
+      "best": -0.07950617283950617,
+      "bad": 0,
+      "rollbacks": 0
+    },
+    "4779049155a65807c6012b35": {
+      "finished": 3,
+      "best": -0.07135802469135803,
+      "bad": 0,
+      "rollbacks": 0
+    },
+    "89b952d705b18fb94158ad5e": {
+      "finished": 1,
+      "best": -0.07822380106571936,
+      "bad": 0,
+      "rollbacks": 0
+    },
+    "49ab3571f4cb50efaa78a725": {
+      "finished": 3,
+      "best": -0.05602131438721137,
+      "bad": 0,
+      "rollbacks": 0
+    },
+    "75bfc9d8527d3ee31f6c8914": {
+      "finished": 1,
+      "best": -0.06035087719298246,
+      "bad": 0,
+      "rollbacks": 0
+    },
+    "75aba1c4f30432530f54aab9": {
+      "finished": 1,
+      "best": -0.07543859649122807,
+      "bad": 0,
+      "rollbacks": 0
+    },
+    "85dd6c89b7382da7c282cd52": {
+      "finished": 4,
+      "best": 0.3424561403508772,
+      "bad": 0,
+      "rollbacks": 0
+    },
+    "07a8a325ffa5f69f22f1b99d": {
+      "finished": 1,
+      "best": -0.08,
+      "bad": 0,
+      "rollbacks": 0
+    },
+    "39fd713f4e240abbc98c08dd": {
+      "finished": 2,
+      "best": -0.07663677130044844,
+      "bad": 0,
+      "rollbacks": 0
+    }
+  },
+  "errors": [
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "frozen validation",
+      "object": 101,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.688,
+        "lead_ms": 75.136,
+        "head_radius": 0.81
+      },
+      "offset_ms": 53.0,
+      "distance_px": 10.22
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "frozen validation",
+      "object": 106,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.688,
+        "lead_ms": 75.136,
+        "head_radius": 0.81
+      },
+      "offset_ms": 54.0,
+      "distance_px": 2.07
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "frozen validation",
+      "object": 107,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.688,
+        "lead_ms": 75.136,
+        "head_radius": 0.81
+      },
+      "offset_ms": 53.0,
+      "distance_px": 15.18
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "frozen validation",
+      "object": 108,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.688,
+        "lead_ms": 75.136,
+        "head_radius": 0.81
+      },
+      "offset_ms": 59.0,
+      "distance_px": 15.37
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "frozen validation",
+      "object": 110,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.688,
+        "lead_ms": 75.136,
+        "head_radius": 0.81
+      },
+      "offset_ms": 30.0,
+      "distance_px": 14.76
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "frozen validation",
+      "object": 111,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.688,
+        "lead_ms": 75.136,
+        "head_radius": 0.81
+      },
+      "offset_ms": 63.0,
+      "distance_px": 15.09
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "frozen validation",
+      "object": 113,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 1.251,
+        "click_ms": 10.0,
+        "aim_radius": 1.025
+      }
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "frozen validation",
+      "object": 118,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 1.251,
+        "click_ms": 10.0,
+        "aim_radius": 1.025
+      },
+      "offset_ms": 70.0,
+      "distance_px": 33.82
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "frozen validation",
+      "object": 125,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 1.251,
+        "click_ms": 10.0,
+        "aim_radius": 1.025
+      },
+      "offset_ms": 45.0,
+      "distance_px": 56.56
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "frozen validation",
+      "object": 137,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.688,
+        "lead_ms": 75.136,
+        "head_radius": 0.81
+      },
+      "offset_ms": 64.0,
+      "distance_px": 11.53
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "frozen validation",
+      "object": 141,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 1.251,
+        "click_ms": 10.0,
+        "aim_radius": 1.025
+      },
+      "offset_ms": 40.0,
+      "distance_px": 40.53
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "frozen validation",
+      "object": 142,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.613,
+        "lead_ms": 56.485,
+        "head_radius": 0.966
+      },
+      "offset_ms": 37.0,
+      "distance_px": 12.51
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "frozen validation",
+      "object": 152,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 2.613,
+        "lead_ms": 56.485,
+        "head_radius": 0.966
+      },
+      "offset_ms": 64.0,
+      "distance_px": 3.78
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "frozen validation",
+      "object": 153,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.688,
+        "lead_ms": 75.136,
+        "head_radius": 0.81
+      },
+      "offset_ms": 38.0,
+      "distance_px": 7.2
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "frozen validation",
+      "object": 156,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.251,
+        "click_ms": 10.0,
+        "aim_radius": 1.025
+      },
+      "offset_ms": 20.0,
+      "distance_px": 19.47
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "frozen validation",
+      "object": 157,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.613,
+        "lead_ms": 56.485,
+        "head_radius": 0.966
+      },
+      "offset_ms": 35.0,
+      "distance_px": 12.38
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 2,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.868,
+        "click_ms": 10.617,
+        "aim_radius": 1.018
+      },
+      "offset_ms": 62.0,
+      "distance_px": 23.6
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 12,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.201,
+        "click_ms": 8.489,
+        "aim_radius": 0.994
+      },
+      "offset_ms": 25.0,
+      "distance_px": 37.06
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 13,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.346,
+        "lead_ms": 47.563,
+        "head_radius": 1.043
+      },
+      "offset_ms": 27.0,
+      "distance_px": 18.64
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 25,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.534,
+        "click_ms": 6.5,
+        "aim_radius": 1.018
+      },
+      "offset_ms": 10.0,
+      "distance_px": 9.71
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 29,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.101,
+        "click_ms": 17.387,
+        "aim_radius": 0.998
+      },
+      "offset_ms": 47.0,
+      "distance_px": 10.78
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 33,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.627,
+        "lead_ms": 42.39,
+        "head_radius": 1.019
+      },
+      "offset_ms": 54.0,
+      "distance_px": 11.44
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 36,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.681,
+        "lead_ms": 32.318,
+        "head_radius": 1.082
+      },
+      "offset_ms": 26.0,
+      "distance_px": 9.69
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 38,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.76,
+        "lead_ms": 67.853,
+        "head_radius": 0.886
+      },
+      "offset_ms": 28.0,
+      "distance_px": 9.72
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 39,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.766,
+        "lead_ms": 45.228,
+        "head_radius": 1.127
+      },
+      "offset_ms": 44.0,
+      "distance_px": 8.8
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 40,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.567,
+        "lead_ms": 45.544,
+        "head_radius": 1.113
+      },
+      "offset_ms": 67.0,
+      "distance_px": 3.5
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 47,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.58,
+        "lead_ms": 47.139,
+        "head_radius": 1.061
+      },
+      "offset_ms": 33.0,
+      "distance_px": 9.68
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 49,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 1.092,
+        "click_ms": 11.504,
+        "aim_radius": 1.042
+      },
+      "offset_ms": 31.0,
+      "distance_px": 68.26
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 50,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.674,
+        "lead_ms": 67.393,
+        "head_radius": 0.792
+      },
+      "offset_ms": 56.0,
+      "distance_px": 9.81
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 51,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.669,
+        "lead_ms": 46.93,
+        "head_radius": 1.084
+      },
+      "offset_ms": 27.0,
+      "distance_px": 7.99
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 52,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.766,
+        "lead_ms": 66.189,
+        "head_radius": 0.839
+      },
+      "offset_ms": 24.0,
+      "distance_px": 1.09
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 53,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 2.678,
+        "lead_ms": 42.158,
+        "head_radius": 1.052
+      },
+      "offset_ms": 71.0,
+      "distance_px": 12.17
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 58,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.115,
+        "click_ms": 6.5,
+        "aim_radius": 1.042
+      },
+      "offset_ms": 25.0,
+      "distance_px": 8.74
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 59,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.211,
+        "click_ms": 12.172,
+        "aim_radius": 1.037
+      },
+      "offset_ms": 27.0,
+      "distance_px": 8.54
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 65,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.858,
+        "click_ms": 15.553,
+        "aim_radius": 1.042
+      },
+      "offset_ms": 62.0,
+      "distance_px": 8.7
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 69,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.057,
+        "click_ms": 6.5,
+        "aim_radius": 1.035
+      },
+      "offset_ms": 55.0,
+      "distance_px": 9.74
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 72,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.104,
+        "click_ms": 6.5,
+        "aim_radius": 0.976
+      },
+      "offset_ms": 37.0,
+      "distance_px": 12.98
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 77,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.68,
+        "click_ms": 13.017,
+        "aim_radius": 1.042
+      },
+      "offset_ms": 24.0,
+      "distance_px": 12.25
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 83,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.059,
+        "click_ms": 7.852,
+        "aim_radius": 1.0
+      },
+      "offset_ms": 46.0,
+      "distance_px": 8.76
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 85,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.966,
+        "click_ms": 24.349,
+        "aim_radius": 1.042
+      },
+      "offset_ms": 38.0,
+      "distance_px": 4.62
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 92,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.474,
+        "lead_ms": 61.858,
+        "head_radius": 0.886
+      },
+      "offset_ms": 53.0,
+      "distance_px": 10.01
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 93,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.226,
+        "click_ms": 16.16,
+        "aim_radius": 0.989
+      },
+      "offset_ms": 15.0,
+      "distance_px": 14.67
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 94,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.766,
+        "lead_ms": 48.359,
+        "head_radius": 1.032
+      },
+      "offset_ms": 55.0,
+      "distance_px": 16.46
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 95,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.748,
+        "lead_ms": 58.17,
+        "head_radius": 0.876
+      },
+      "offset_ms": 50.0,
+      "distance_px": 10.38
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 101,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.646,
+        "lead_ms": 73.868,
+        "head_radius": 0.917
+      },
+      "offset_ms": 50.0,
+      "distance_px": 9.9
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 103,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.766,
+        "lead_ms": 66.154,
+        "head_radius": 0.974
+      },
+      "offset_ms": 47.0,
+      "distance_px": 13.44
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 107,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.756,
+        "lead_ms": 71.901,
+        "head_radius": 0.933
+      },
+      "offset_ms": 27.0,
+      "distance_px": 8.32
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 108,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.766,
+        "lead_ms": 62.033,
+        "head_radius": 0.925
+      },
+      "offset_ms": 30.0,
+      "distance_px": 0.61
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 110,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.597,
+        "lead_ms": 77.988,
+        "head_radius": 0.891
+      },
+      "offset_ms": 42.0,
+      "distance_px": 12.12
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 111,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.536,
+        "lead_ms": 68.016,
+        "head_radius": 0.919
+      },
+      "offset_ms": 45.0,
+      "distance_px": 13.3
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 114,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.611,
+        "lead_ms": 65.148,
+        "head_radius": 0.905
+      },
+      "offset_ms": 13.0,
+      "distance_px": 6.67
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 118,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 1.031,
+        "click_ms": 11.28,
+        "aim_radius": 0.956
+      },
+      "offset_ms": 25.0,
+      "distance_px": 52.45
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 130,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.694,
+        "click_ms": 23.98,
+        "aim_radius": 0.918
+      },
+      "offset_ms": 37.0,
+      "distance_px": 18.43
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 137,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.766,
+        "lead_ms": 72.991,
+        "head_radius": 0.938
+      },
+      "offset_ms": 43.0,
+      "distance_px": 15.05
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 141,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 1.319,
+        "click_ms": 23.185,
+        "aim_radius": 0.91
+      },
+      "offset_ms": 14.0,
+      "distance_px": 60.24
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 142,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.766,
+        "lead_ms": 45.619,
+        "head_radius": 1.091
+      },
+      "offset_ms": 30.0,
+      "distance_px": 11.1
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 151,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.812,
+        "click_ms": 6.5,
+        "aim_radius": 0.846
+      },
+      "offset_ms": 41.0,
+      "distance_px": 8.95
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 153,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.766,
+        "lead_ms": 69.462,
+        "head_radius": 0.964
+      },
+      "offset_ms": 41.0,
+      "distance_px": 3.51
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 157,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.605,
+        "lead_ms": 49.094,
+        "head_radius": 1.006
+      },
+      "offset_ms": 55.0,
+      "distance_px": 11.68
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 166,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 1.805,
+        "click_ms": 6.5,
+        "aim_radius": 0.894
+      },
+      "offset_ms": 16.0,
+      "distance_px": 4.48
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 168,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.577,
+        "lead_ms": 68.975,
+        "head_radius": 0.899
+      },
+      "offset_ms": 25.0,
+      "distance_px": 5.84
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 169,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.75,
+        "click_ms": 23.605,
+        "aim_radius": 0.895
+      },
+      "offset_ms": 50.0,
+      "distance_px": 5.38
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 174,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.715,
+        "click_ms": 18.575,
+        "aim_radius": 0.934
+      },
+      "offset_ms": 43.0,
+      "distance_px": 14.52
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 175,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.626,
+        "lead_ms": 42.486,
+        "head_radius": 1.084
+      },
+      "offset_ms": 35.0,
+      "distance_px": 6.75
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 176,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.65,
+        "lead_ms": 63.266,
+        "head_radius": 0.832
+      },
+      "offset_ms": 41.0,
+      "distance_px": 12.75
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 184,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.061,
+        "lead_ms": 46.388,
+        "head_radius": 0.946
+      },
+      "offset_ms": 39.0,
+      "distance_px": 8.26
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 192,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.724,
+        "click_ms": 15.241,
+        "aim_radius": 0.952
+      },
+      "offset_ms": 38.0,
+      "distance_px": 18.65
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 194,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.571,
+        "lead_ms": 53.196,
+        "head_radius": 0.834
+      },
+      "offset_ms": 38.0,
+      "distance_px": 6.72
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 199,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.372,
+        "lead_ms": 35.398,
+        "head_radius": 1.059
+      },
+      "offset_ms": 32.0,
+      "distance_px": 8.66
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 203,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 1.431,
+        "click_ms": 15.083,
+        "aim_radius": 0.834
+      },
+      "offset_ms": 69.0,
+      "distance_px": 44.16
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 204,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.439,
+        "lead_ms": 49.752,
+        "head_radius": 1.014
+      },
+      "offset_ms": 19.0,
+      "distance_px": 11.62
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 208,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.379,
+        "lead_ms": 43.455,
+        "head_radius": 1.062
+      },
+      "offset_ms": 57.0,
+      "distance_px": 5.97
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 213,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.248,
+        "click_ms": 24.117,
+        "aim_radius": 0.899
+      },
+      "offset_ms": 30.0,
+      "distance_px": 33.14
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 216,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.386,
+        "lead_ms": 45.232,
+        "head_radius": 1.086
+      },
+      "offset_ms": 18.0,
+      "distance_px": 7.53
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 217,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.327,
+        "lead_ms": 39.897,
+        "head_radius": 1.008
+      },
+      "offset_ms": 73.0,
+      "distance_px": 4.45
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 222,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 1.17,
+        "click_ms": 12.49,
+        "aim_radius": 0.911
+      },
+      "offset_ms": 29.0,
+      "distance_px": 57.68
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 223,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.5,
+        "lead_ms": 36.659,
+        "head_radius": 1.036
+      },
+      "offset_ms": 30.0,
+      "distance_px": 4.73
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 226,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.608,
+        "lead_ms": 53.191,
+        "head_radius": 1.037
+      },
+      "offset_ms": 36.0,
+      "distance_px": 12.62
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 227,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.102,
+        "lead_ms": 52.272,
+        "head_radius": 1.063
+      },
+      "offset_ms": 30.0,
+      "distance_px": 12.68
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 230,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.711,
+        "click_ms": 29.644,
+        "aim_radius": 0.952
+      },
+      "offset_ms": 12.0,
+      "distance_px": 5.37
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 231,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.269,
+        "lead_ms": 54.146,
+        "head_radius": 1.079
+      },
+      "offset_ms": 59.0,
+      "distance_px": 11.22
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 235,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.028,
+        "lead_ms": 47.416,
+        "head_radius": 1.022
+      },
+      "offset_ms": 66.0,
+      "distance_px": 10.95
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 239,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.708,
+        "click_ms": 25.744,
+        "aim_radius": 0.916
+      },
+      "offset_ms": 13.0,
+      "distance_px": 7.4
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 245,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.698,
+        "click_ms": 24.103,
+        "aim_radius": 1.007
+      },
+      "offset_ms": 13.0,
+      "distance_px": 8.08
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 248,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.33,
+        "lead_ms": 63.482,
+        "head_radius": 0.893
+      },
+      "offset_ms": 33.0,
+      "distance_px": 5.54
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 251,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.514,
+        "click_ms": 23.964,
+        "aim_radius": 0.92
+      },
+      "offset_ms": 28.0,
+      "distance_px": 9.5
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 252,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.236,
+        "click_ms": 32.693,
+        "aim_radius": 0.98
+      },
+      "offset_ms": 53.0,
+      "distance_px": 8.19
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 258,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.43,
+        "click_ms": 41.1,
+        "aim_radius": 0.965
+      },
+      "offset_ms": 53.0,
+      "distance_px": 6.81
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 259,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.267,
+        "click_ms": 23.55,
+        "aim_radius": 0.916
+      },
+      "offset_ms": 28.0,
+      "distance_px": 12.85
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 261,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.675,
+        "click_ms": 31.759,
+        "aim_radius": 0.983
+      },
+      "offset_ms": 41.0,
+      "distance_px": 9.87
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 262,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.352,
+        "click_ms": 36.133,
+        "aim_radius": 1.012
+      },
+      "offset_ms": 32.0,
+      "distance_px": 3.61
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 265,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.439,
+        "click_ms": 17.347,
+        "aim_radius": 0.924
+      },
+      "offset_ms": 6.0,
+      "distance_px": 26.36
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 266,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.608,
+        "click_ms": 29.647,
+        "aim_radius": 0.966
+      },
+      "offset_ms": 20.0,
+      "distance_px": 8.84
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 268,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 1.5,
+        "click_ms": 27.893,
+        "aim_radius": 1.009
+      },
+      "offset_ms": 97.0,
+      "distance_px": 27.28
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 269,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.492,
+        "lead_ms": 62.498,
+        "head_radius": 0.833
+      },
+      "offset_ms": 61.0,
+      "distance_px": 5.61
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 272,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.528,
+        "click_ms": 39.712,
+        "aim_radius": 0.877
+      },
+      "offset_ms": 26.0,
+      "distance_px": 15.94
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 273,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.295,
+        "click_ms": 41.384,
+        "aim_radius": 0.874
+      },
+      "offset_ms": 60.0,
+      "distance_px": 13.16
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 275,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.679,
+        "click_ms": 38.831,
+        "aim_radius": 0.908
+      },
+      "offset_ms": 30.0,
+      "distance_px": 6.72
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 276,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.46,
+        "click_ms": 29.319,
+        "aim_radius": 0.888
+      },
+      "offset_ms": 28.0,
+      "distance_px": 6.82
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 287,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.275,
+        "lead_ms": 49.871,
+        "head_radius": 0.904
+      },
+      "offset_ms": 45.0,
+      "distance_px": 8.15
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 290,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.969,
+        "lead_ms": 33.837,
+        "head_radius": 1.044
+      },
+      "offset_ms": 49.0,
+      "distance_px": 14.92
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 291,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 2.305,
+        "lead_ms": 50.763,
+        "head_radius": 0.87
+      },
+      "offset_ms": 58.0,
+      "distance_px": 4.04
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 302,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 1.193,
+        "click_ms": 14.431,
+        "aim_radius": 0.903
+      },
+      "offset_ms": 82.0,
+      "distance_px": 37.25
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 309,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.901,
+        "lead_ms": 28.807,
+        "head_radius": 1.026
+      },
+      "offset_ms": 48.0,
+      "distance_px": 10.52
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 319,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 2.0,
+        "lead_ms": 39.368,
+        "head_radius": 0.951
+      },
+      "offset_ms": 93.0,
+      "distance_px": 24.9
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 320,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.838,
+        "lead_ms": 57.038,
+        "head_radius": 0.872
+      },
+      "offset_ms": 45.0,
+      "distance_px": 24.72
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 321,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.815,
+        "click_ms": 57.242,
+        "aim_radius": 0.971
+      },
+      "offset_ms": 43.0,
+      "distance_px": 13.2
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 322,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.898,
+        "lead_ms": 22.732,
+        "head_radius": 1.059
+      },
+      "offset_ms": 34.0,
+      "distance_px": 12.34
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 2,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.317,
+        "click_ms": 38.702,
+        "aim_radius": 0.907
+      },
+      "offset_ms": 27.0,
+      "distance_px": 30.3
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 8,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.092,
+        "lead_ms": 59.811,
+        "head_radius": 0.952
+      },
+      "offset_ms": 32.0,
+      "distance_px": 16.06
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 13,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.789,
+        "lead_ms": 51.975,
+        "head_radius": 1.014
+      },
+      "offset_ms": 51.0,
+      "distance_px": 22.28
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 18,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.26,
+        "lead_ms": 56.581,
+        "head_radius": 0.816
+      },
+      "offset_ms": 46.0,
+      "distance_px": 6.72
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 29,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 1.173,
+        "click_ms": 42.723,
+        "aim_radius": 0.886
+      },
+      "offset_ms": 80.0,
+      "distance_px": 12.09
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 34,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 1.945,
+        "lead_ms": 49.939,
+        "head_radius": 1.05
+      },
+      "offset_ms": 39.0,
+      "distance_px": 22.37
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 36,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.06,
+        "lead_ms": 40.24,
+        "head_radius": 0.978
+      },
+      "offset_ms": 25.0,
+      "distance_px": 4.18
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 38,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.593,
+        "lead_ms": 42.734,
+        "head_radius": 0.846
+      },
+      "offset_ms": 30.0,
+      "distance_px": 20.52
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 44,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.4,
+        "lead_ms": 41.163,
+        "head_radius": 1.053
+      },
+      "offset_ms": 46.0,
+      "distance_px": 19.62
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 47,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.515,
+        "lead_ms": 38.538,
+        "head_radius": 0.993
+      },
+      "offset_ms": 47.0,
+      "distance_px": 22.94
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 49,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.989,
+        "click_ms": 46.017,
+        "aim_radius": 0.851
+      },
+      "offset_ms": -6.0,
+      "distance_px": 72.31
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 50,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.847,
+        "lead_ms": 55.906,
+        "head_radius": 0.841
+      },
+      "offset_ms": 18.0,
+      "distance_px": 8.93
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 52,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.624,
+        "lead_ms": 58.548,
+        "head_radius": 0.855
+      },
+      "offset_ms": 28.0,
+      "distance_px": 19.1
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 53,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.352,
+        "lead_ms": 40.553,
+        "head_radius": 1.032
+      },
+      "offset_ms": 23.0,
+      "distance_px": 12.92
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 55,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.453,
+        "click_ms": 49.946,
+        "aim_radius": 0.956
+      },
+      "offset_ms": 8.0,
+      "distance_px": 18.49
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 59,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.327,
+        "click_ms": 52.98,
+        "aim_radius": 0.877
+      },
+      "offset_ms": 31.0,
+      "distance_px": 9.87
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 61,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 1.803,
+        "lead_ms": 64.612,
+        "head_radius": 0.818
+      },
+      "offset_ms": 77.0,
+      "distance_px": 4.35
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 63,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.459,
+        "click_ms": 36.613,
+        "aim_radius": 0.88
+      },
+      "offset_ms": -1.0,
+      "distance_px": 11.51
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 64,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.578,
+        "click_ms": 49.23,
+        "aim_radius": 0.901
+      },
+      "offset_ms": 6.0,
+      "distance_px": 10.41
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 65,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.335,
+        "click_ms": 47.151,
+        "aim_radius": 0.886
+      },
+      "offset_ms": 14.0,
+      "distance_px": 7.03
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 73,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.493,
+        "lead_ms": 44.618,
+        "head_radius": 1.017
+      },
+      "offset_ms": 25.0,
+      "distance_px": 13.39
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 83,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.826,
+        "click_ms": 50.229,
+        "aim_radius": 0.93
+      },
+      "offset_ms": 39.0,
+      "distance_px": 9.22
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 87,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.428,
+        "lead_ms": 60.825,
+        "head_radius": 0.872
+      },
+      "offset_ms": 33.0,
+      "distance_px": 15.04
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 92,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 1.215,
+        "lead_ms": 66.247,
+        "head_radius": 0.887
+      },
+      "offset_ms": 82.0,
+      "distance_px": 26.32
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 95,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 1.697,
+        "lead_ms": 60.002,
+        "head_radius": 0.735
+      },
+      "offset_ms": 82.0,
+      "distance_px": 27.62
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 96,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.826,
+        "lead_ms": 53.572,
+        "head_radius": 0.782
+      },
+      "offset_ms": 49.0,
+      "distance_px": 17.01
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 102,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 1.595,
+        "lead_ms": 60.277,
+        "head_radius": 0.818
+      },
+      "offset_ms": 71.0,
+      "distance_px": 11.49
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 103,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.219,
+        "lead_ms": 55.36,
+        "head_radius": 0.87
+      },
+      "offset_ms": 59.0,
+      "distance_px": 36.35
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 104,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.476,
+        "lead_ms": 54.19,
+        "head_radius": 0.842
+      },
+      "offset_ms": 59.0,
+      "distance_px": 28.98
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 105,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.708,
+        "click_ms": 42.087,
+        "aim_radius": 0.891
+      },
+      "offset_ms": 52.0,
+      "distance_px": 11.79
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 106,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.63,
+        "lead_ms": 56.564,
+        "head_radius": 0.856
+      },
+      "offset_ms": 39.0,
+      "distance_px": 23.58
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 107,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.469,
+        "lead_ms": 61.849,
+        "head_radius": 0.877
+      },
+      "offset_ms": 20.0,
+      "distance_px": 42.02
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 108,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.454,
+        "lead_ms": 48.231,
+        "head_radius": 0.805
+      },
+      "offset_ms": 61.0,
+      "distance_px": 16.37
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 109,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 1.424,
+        "lead_ms": 54.779,
+        "head_radius": 0.901
+      },
+      "offset_ms": 22.0,
+      "distance_px": 60.04
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 110,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.441,
+        "lead_ms": 57.733,
+        "head_radius": 0.771
+      },
+      "offset_ms": 35.0,
+      "distance_px": 27.76
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 111,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.49,
+        "lead_ms": 51.232,
+        "head_radius": 0.822
+      },
+      "offset_ms": 40.0,
+      "distance_px": 4.13
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 118,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 1.359,
+        "click_ms": 30.284,
+        "aim_radius": 0.929
+      },
+      "offset_ms": -7.0,
+      "distance_px": 50.28
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 125,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 1.595,
+        "click_ms": 31.188,
+        "aim_radius": 0.948
+      },
+      "offset_ms": 42.0,
+      "distance_px": 28.0
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 130,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 1.969,
+        "click_ms": 29.636,
+        "aim_radius": 0.82
+      },
+      "offset_ms": 7.0,
+      "distance_px": 62.42
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 136,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.091,
+        "lead_ms": 54.452,
+        "head_radius": 1.031
+      },
+      "offset_ms": 68.0,
+      "distance_px": 71.34
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 137,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.578,
+        "lead_ms": 55.001,
+        "head_radius": 0.852
+      },
+      "offset_ms": 46.0,
+      "distance_px": 41.84
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 142,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.362,
+        "lead_ms": 41.852,
+        "head_radius": 1.007
+      },
+      "offset_ms": 44.0,
+      "distance_px": 49.27
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 152,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 1.207,
+        "lead_ms": 49.994,
+        "head_radius": 1.053
+      },
+      "offset_ms": 117.0,
+      "distance_px": 82.04
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 153,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.492,
+        "lead_ms": 59.768,
+        "head_radius": 0.769
+      },
+      "offset_ms": 51.0,
+      "distance_px": 27.81
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 157,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 1.163,
+        "lead_ms": 50.045,
+        "head_radius": 0.927
+      },
+      "offset_ms": 82.0,
+      "distance_px": 67.19
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 174,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 1.669,
+        "click_ms": 42.55,
+        "aim_radius": 0.839
+      },
+      "offset_ms": 91.0,
+      "distance_px": 7.2
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 175,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.259,
+        "lead_ms": 42.831,
+        "head_radius": 0.961
+      },
+      "offset_ms": 34.0,
+      "distance_px": 59.91
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 176,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.596,
+        "lead_ms": 57.62,
+        "head_radius": 0.813
+      },
+      "offset_ms": 41.0,
+      "distance_px": 34.75
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 177,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.647,
+        "lead_ms": 54.869,
+        "head_radius": 0.753
+      },
+      "offset_ms": 18.0,
+      "distance_px": 27.49
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 179,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.525,
+        "lead_ms": 61.689,
+        "head_radius": 0.862
+      },
+      "offset_ms": 22.0,
+      "distance_px": 21.85
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 183,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.382,
+        "click_ms": 24.171,
+        "aim_radius": 0.929
+      },
+      "offset_ms": 27.0,
+      "distance_px": 26.89
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 184,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.227,
+        "lead_ms": 50.167,
+        "head_radius": 1.002
+      },
+      "offset_ms": 25.0,
+      "distance_px": 39.72
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 194,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.724,
+        "lead_ms": 48.155,
+        "head_radius": 0.81
+      },
+      "offset_ms": 54.0,
+      "distance_px": 31.49
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 195,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.858,
+        "lead_ms": 49.24,
+        "head_radius": 0.799
+      },
+      "offset_ms": 25.0,
+      "distance_px": 26.54
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 199,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.381,
+        "lead_ms": 36.917,
+        "head_radius": 1.005
+      },
+      "offset_ms": 38.0,
+      "distance_px": 56.48
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 204,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.506,
+        "lead_ms": 45.165,
+        "head_radius": 1.016
+      },
+      "offset_ms": 30.0,
+      "distance_px": 37.88
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 207,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 1.441,
+        "lead_ms": 41.955,
+        "head_radius": 0.954
+      },
+      "offset_ms": 83.0,
+      "distance_px": 34.4
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 208,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.599,
+        "lead_ms": 44.501,
+        "head_radius": 1.031
+      },
+      "offset_ms": 35.0,
+      "distance_px": 18.28
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 213,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.595,
+        "click_ms": 24.709,
+        "aim_radius": 0.954
+      },
+      "offset_ms": 29.0,
+      "distance_px": 15.67
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 216,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.31,
+        "lead_ms": 41.312,
+        "head_radius": 1.09
+      },
+      "offset_ms": 32.0,
+      "distance_px": 44.73
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 217,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.418,
+        "lead_ms": 38.038,
+        "head_radius": 1.077
+      },
+      "offset_ms": 35.0,
+      "distance_px": 14.45
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 222,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 1.637,
+        "click_ms": 12.604,
+        "aim_radius": 0.975
+      },
+      "offset_ms": 66.0,
+      "distance_px": 58.19
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 223,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.281,
+        "lead_ms": 47.336,
+        "head_radius": 1.031
+      },
+      "offset_ms": 28.0,
+      "distance_px": 46.26
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 226,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.348,
+        "lead_ms": 40.848,
+        "head_radius": 1.016
+      },
+      "offset_ms": 52.0,
+      "distance_px": 21.66
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 227,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.298,
+        "lead_ms": 39.805,
+        "head_radius": 1.022
+      },
+      "offset_ms": 29.0,
+      "distance_px": 19.98
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 230,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.684,
+        "click_ms": 34.798,
+        "aim_radius": 0.919
+      },
+      "offset_ms": 59.0,
+      "distance_px": 7.6
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 231,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.389,
+        "lead_ms": 52.157,
+        "head_radius": 0.937
+      },
+      "offset_ms": 46.0,
+      "distance_px": 35.87
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 235,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.531,
+        "lead_ms": 48.216,
+        "head_radius": 1.003
+      },
+      "offset_ms": 58.0,
+      "distance_px": 26.14
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 239,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 1.639,
+        "click_ms": 35.585,
+        "aim_radius": 0.942
+      },
+      "offset_ms": 11.0,
+      "distance_px": 24.57
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 246,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 2.126,
+        "click_ms": 29.019,
+        "aim_radius": 0.942
+      }
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 248,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.743,
+        "lead_ms": 54.639,
+        "head_radius": 0.812
+      },
+      "offset_ms": 57.0,
+      "distance_px": 9.77
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 251,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.906,
+        "click_ms": 48.051,
+        "aim_radius": 0.987
+      },
+      "offset_ms": 38.0,
+      "distance_px": 21.31
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 252,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 1.484,
+        "click_ms": 25.425,
+        "aim_radius": 0.96
+      },
+      "offset_ms": 73.0,
+      "distance_px": 19.6
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 259,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.989,
+        "click_ms": 31.108,
+        "aim_radius": 0.995
+      },
+      "offset_ms": 0.0,
+      "distance_px": 21.36
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 261,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 1.925,
+        "click_ms": 23.394,
+        "aim_radius": 0.99
+      }
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 266,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.26,
+        "click_ms": 43.037,
+        "aim_radius": 0.958
+      },
+      "offset_ms": 17.0,
+      "distance_px": 7.35
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 269,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.62,
+        "lead_ms": 56.275,
+        "head_radius": 0.844
+      },
+      "offset_ms": 20.0,
+      "distance_px": 9.01
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 274,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.218,
+        "click_ms": 57.046,
+        "aim_radius": 1.02
+      },
+      "offset_ms": 48.0,
+      "distance_px": 13.29
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 280,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.039,
+        "click_ms": 61.046,
+        "aim_radius": 1.0
+      },
+      "offset_ms": 33.0,
+      "distance_px": 18.31
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 286,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 1.747,
+        "lead_ms": 42.36,
+        "head_radius": 1.033
+      },
+      "offset_ms": 99.0,
+      "distance_px": 41.32
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 291,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 1.44,
+        "lead_ms": 39.969,
+        "head_radius": 0.829
+      },
+      "offset_ms": 48.0,
+      "distance_px": 27.08
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 303,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.183,
+        "lead_ms": 48.585,
+        "head_radius": 0.957
+      },
+      "offset_ms": 70.0,
+      "distance_px": 48.71
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 306,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 2.186,
+        "click_ms": 45.415,
+        "aim_radius": 1.025
+      },
+      "offset_ms": 39.0,
+      "distance_px": 7.18
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 309,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.353,
+        "lead_ms": 57.223,
+        "head_radius": 0.971
+      },
+      "offset_ms": 39.0,
+      "distance_px": 40.77
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 310,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.361,
+        "lead_ms": 54.981,
+        "head_radius": 1.084
+      },
+      "offset_ms": 24.0,
+      "distance_px": 28.4
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 316,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.431,
+        "lead_ms": 53.571,
+        "head_radius": 1.058
+      },
+      "offset_ms": 22.0,
+      "distance_px": 27.1
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 320,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.665,
+        "lead_ms": 67.196,
+        "head_radius": 0.834
+      },
+      "offset_ms": 40.0,
+      "distance_px": 24.21
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 335,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 2.059,
+        "click_ms": 40.042,
+        "aim_radius": 1.008
+      },
+      "offset_ms": 25.0,
+      "distance_px": 61.0
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 336,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 1.397,
+        "lead_ms": 45.31,
+        "head_radius": 0.97
+      },
+      "offset_ms": 100.0,
+      "distance_px": 46.6
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 337,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.594,
+        "lead_ms": 75.596,
+        "head_radius": 0.875
+      },
+      "offset_ms": 63.0,
+      "distance_px": 22.82
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 354,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 1.63,
+        "lead_ms": 64.822,
+        "head_radius": 0.808
+      },
+      "offset_ms": 43.0,
+      "distance_px": 20.8
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 364,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.575,
+        "click_ms": 68.982,
+        "aim_radius": 0.95
+      },
+      "offset_ms": 22.0,
+      "distance_px": 3.2
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 369,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.766,
+        "click_ms": 55.205,
+        "aim_radius": 1.042
+      },
+      "offset_ms": 17.0,
+      "distance_px": 8.62
+    },
+    {
+      "map": "d38a168e033c1b44cb1a401d",
+      "phase": "training",
+      "object": 372,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.547,
+        "click_ms": 73.538,
+        "aim_radius": 1.042
+      },
+      "offset_ms": 4.0,
+      "distance_px": 24.56
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "frozen validation",
+      "object": 0,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.636,
+        "lead_ms": 73.409,
+        "head_radius": 0.89
+      },
+      "offset_ms": 44.0,
+      "distance_px": 16.17
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "frozen validation",
+      "object": 1,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.636,
+        "lead_ms": 73.409,
+        "head_radius": 0.89
+      },
+      "offset_ms": 48.0,
+      "distance_px": 27.59
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "frozen validation",
+      "object": 2,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.636,
+        "lead_ms": 73.409,
+        "head_radius": 0.89
+      },
+      "offset_ms": 40.0,
+      "distance_px": 46.97
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "frozen validation",
+      "object": 7,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.31,
+        "lead_ms": 61.984,
+        "head_radius": 1.086
+      },
+      "offset_ms": 48.0,
+      "distance_px": 28.47
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "frozen validation",
+      "object": 8,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.636,
+        "lead_ms": 73.409,
+        "head_radius": 0.89
+      },
+      "offset_ms": 39.0,
+      "distance_px": 37.54
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "frozen validation",
+      "object": 31,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.688,
+        "click_ms": 66.609,
+        "aim_radius": 1.025
+      },
+      "offset_ms": 18.0,
+      "distance_px": 27.56
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "frozen validation",
+      "object": 32,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.31,
+        "lead_ms": 61.984,
+        "head_radius": 1.086
+      },
+      "offset_ms": 27.0,
+      "distance_px": 36.57
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "frozen validation",
+      "object": 80,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.31,
+        "lead_ms": 61.984,
+        "head_radius": 1.086
+      },
+      "offset_ms": 38.0,
+      "distance_px": 79.5
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 0,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 1.715,
+        "lead_ms": 73.35,
+        "head_radius": 0.853
+      },
+      "offset_ms": 75.0,
+      "distance_px": 32.06
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 1,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.637,
+        "lead_ms": 79.114,
+        "head_radius": 0.884
+      },
+      "offset_ms": 38.0,
+      "distance_px": 29.04
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 2,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.464,
+        "lead_ms": 78.27,
+        "head_radius": 0.875
+      },
+      "offset_ms": 35.0,
+      "distance_px": 59.16
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 7,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.193,
+        "lead_ms": 64.598,
+        "head_radius": 1.078
+      },
+      "offset_ms": 40.0,
+      "distance_px": 42.04
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 23,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.599,
+        "click_ms": 59.581,
+        "aim_radius": 0.923
+      },
+      "offset_ms": 36.0,
+      "distance_px": 7.61
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 24,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.522,
+        "lead_ms": 57.945,
+        "head_radius": 1.067
+      },
+      "offset_ms": 45.0,
+      "distance_px": 23.54
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 30,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.601,
+        "lead_ms": 71.116,
+        "head_radius": 0.881
+      },
+      "offset_ms": 63.0,
+      "distance_px": 57.44
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 32,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.394,
+        "lead_ms": 64.249,
+        "head_radius": 1.11
+      },
+      "offset_ms": 81.0,
+      "distance_px": 77.99
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 40,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.502,
+        "lead_ms": 66.486,
+        "head_radius": 1.102
+      },
+      "offset_ms": 46.0,
+      "distance_px": 47.96
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 41,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.632,
+        "lead_ms": 75.264,
+        "head_radius": 0.852
+      },
+      "offset_ms": 70.0,
+      "distance_px": 33.34
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 62,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.434,
+        "click_ms": 42.404,
+        "aim_radius": 0.936
+      },
+      "offset_ms": 49.0,
+      "distance_px": 6.33
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 70,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 2.568,
+        "click_ms": 55.946,
+        "aim_radius": 0.923
+      },
+      "offset_ms": 58.0,
+      "distance_px": 15.92
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 71,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.337,
+        "lead_ms": 74.116,
+        "head_radius": 0.831
+      },
+      "offset_ms": 31.0,
+      "distance_px": 29.49
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 80,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.233,
+        "lead_ms": 64.058,
+        "head_radius": 1.1
+      },
+      "offset_ms": 57.0,
+      "distance_px": 69.84
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 104,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 1.378,
+        "lead_ms": 72.031,
+        "head_radius": 1.059
+      },
+      "offset_ms": 18.0,
+      "distance_px": 43.33
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 2,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.207,
+        "lead_ms": 69.679,
+        "head_radius": 0.82
+      },
+      "offset_ms": 51.0,
+      "distance_px": 59.38
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 7,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.938,
+        "lead_ms": 58.957,
+        "head_radius": 1.065
+      },
+      "offset_ms": 48.0,
+      "distance_px": 52.02
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 8,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.285,
+        "lead_ms": 65.795,
+        "head_radius": 0.87
+      },
+      "offset_ms": 28.0,
+      "distance_px": 64.84
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 27,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.503,
+        "click_ms": 47.543,
+        "aim_radius": 0.958
+      },
+      "offset_ms": 0.0,
+      "distance_px": 15.43
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 29,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 2.575,
+        "click_ms": 56.832,
+        "aim_radius": 1.042
+      },
+      "offset_ms": -5.0,
+      "distance_px": 14.56
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 30,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.089,
+        "lead_ms": 71.928,
+        "head_radius": 0.871
+      },
+      "offset_ms": 44.0,
+      "distance_px": 63.73
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 32,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.955,
+        "lead_ms": 51.001,
+        "head_radius": 1.021
+      },
+      "offset_ms": 24.0,
+      "distance_px": 43.1
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 44,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.132,
+        "lead_ms": 57.206,
+        "head_radius": 1.044
+      },
+      "offset_ms": 43.0,
+      "distance_px": 62.34
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 45,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.264,
+        "lead_ms": 64.321,
+        "head_radius": 0.836
+      },
+      "offset_ms": 57.0,
+      "distance_px": 28.46
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 55,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.766,
+        "click_ms": 41.179,
+        "aim_radius": 1.009
+      },
+      "offset_ms": 30.0,
+      "distance_px": 4.18
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 0,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 1.422,
+        "lead_ms": 73.107,
+        "head_radius": 0.831
+      },
+      "offset_ms": 76.0,
+      "distance_px": 40.15
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 2,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.045,
+        "lead_ms": 49.605,
+        "head_radius": 0.76
+      },
+      "offset_ms": 35.0,
+      "distance_px": 56.22
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 7,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.804,
+        "lead_ms": 56.937,
+        "head_radius": 1.043
+      },
+      "offset_ms": 43.0,
+      "distance_px": 50.78
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 24,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.957,
+        "lead_ms": 48.619,
+        "head_radius": 0.988
+      },
+      "offset_ms": 40.0,
+      "distance_px": 42.82
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 27,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.656,
+        "click_ms": 39.83,
+        "aim_radius": 0.97
+      },
+      "offset_ms": 9.0,
+      "distance_px": 9.68
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 29,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 2.619,
+        "click_ms": 59.368,
+        "aim_radius": 1.022
+      },
+      "offset_ms": -4.0,
+      "distance_px": 17.48
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 30,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.04,
+        "lead_ms": 52.145,
+        "head_radius": 0.86
+      },
+      "offset_ms": 39.0,
+      "distance_px": 43.78
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 31,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.523,
+        "click_ms": 49.201,
+        "aim_radius": 0.975
+      },
+      "offset_ms": 35.0,
+      "distance_px": 7.86
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 32,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.85,
+        "lead_ms": 37.486,
+        "head_radius": 0.991
+      },
+      "offset_ms": 23.0,
+      "distance_px": 56.76
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 44,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.894,
+        "lead_ms": 33.296,
+        "head_radius": 1.127
+      },
+      "offset_ms": 46.0,
+      "distance_px": 47.32
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 55,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 2.626,
+        "click_ms": 31.856,
+        "aim_radius": 0.961
+      },
+      "offset_ms": 37.0,
+      "distance_px": 5.13
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 63,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.163,
+        "lead_ms": 41.007,
+        "head_radius": 0.769
+      },
+      "offset_ms": 41.0,
+      "distance_px": 54.06
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "frozen validation",
+      "object": 0,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 1.123,
+        "lead_ms": 49.277,
+        "head_radius": 0.827
+      },
+      "offset_ms": 95.0,
+      "distance_px": 51.11
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "frozen validation",
+      "object": 2,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.123,
+        "lead_ms": 49.277,
+        "head_radius": 0.827
+      },
+      "offset_ms": 54.0,
+      "distance_px": 62.04
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "frozen validation",
+      "object": 7,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.884,
+        "lead_ms": 38.445,
+        "head_radius": 1.051
+      },
+      "offset_ms": 30.0,
+      "distance_px": 35.92
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "frozen validation",
+      "object": 27,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.581,
+        "click_ms": 43.062,
+        "aim_radius": 0.994
+      },
+      "offset_ms": -4.0,
+      "distance_px": 9.04
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "frozen validation",
+      "object": 39,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.581,
+        "click_ms": 43.062,
+        "aim_radius": 0.994
+      },
+      "offset_ms": 18.0,
+      "distance_px": 1.0
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "frozen validation",
+      "object": 40,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.884,
+        "lead_ms": 38.445,
+        "head_radius": 1.051
+      },
+      "offset_ms": 42.0,
+      "distance_px": 49.19
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "frozen validation",
+      "object": 44,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.884,
+        "lead_ms": 38.445,
+        "head_radius": 1.051
+      },
+      "offset_ms": 39.0,
+      "distance_px": 42.46
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "frozen validation",
+      "object": 45,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.123,
+        "lead_ms": 49.277,
+        "head_radius": 0.827
+      },
+      "offset_ms": 45.0,
+      "distance_px": 25.81
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 0,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.343,
+        "lead_ms": 40.646,
+        "head_radius": 0.829
+      },
+      "offset_ms": 54.0,
+      "distance_px": 45.83
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 1,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.228,
+        "lead_ms": 50.845,
+        "head_radius": 0.856
+      },
+      "offset_ms": 76.0,
+      "distance_px": 55.62
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 2,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.093,
+        "lead_ms": 45.73,
+        "head_radius": 0.906
+      },
+      "offset_ms": 54.0,
+      "distance_px": 57.59
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 3,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.051,
+        "lead_ms": 48.573,
+        "head_radius": 0.867
+      },
+      "offset_ms": 82.0,
+      "distance_px": 47.33
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 7,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.95,
+        "lead_ms": 43.313,
+        "head_radius": 1.052
+      },
+      "offset_ms": 59.0,
+      "distance_px": 48.23
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 27,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 2.626,
+        "click_ms": 43.943,
+        "aim_radius": 0.931
+      },
+      "offset_ms": 26.0,
+      "distance_px": 5.09
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 29,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 2.473,
+        "click_ms": 45.107,
+        "aim_radius": 1.042
+      },
+      "offset_ms": 2.0,
+      "distance_px": 19.49
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 30,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.335,
+        "lead_ms": 42.392,
+        "head_radius": 0.85
+      },
+      "offset_ms": 41.0,
+      "distance_px": 28.4
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 31,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.732,
+        "click_ms": 53.629,
+        "aim_radius": 1.042
+      },
+      "offset_ms": 13.0,
+      "distance_px": 7.16
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 32,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.963,
+        "lead_ms": 39.314,
+        "head_radius": 1.088
+      },
+      "offset_ms": 39.0,
+      "distance_px": 36.25
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 0,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.214,
+        "lead_ms": 44.088,
+        "head_radius": 0.813
+      },
+      "offset_ms": 47.0,
+      "distance_px": 31.27
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 1,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.265,
+        "lead_ms": 51.039,
+        "head_radius": 0.772
+      },
+      "offset_ms": 34.0,
+      "distance_px": 28.49
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 7,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.08,
+        "lead_ms": 41.213,
+        "head_radius": 1.042
+      },
+      "offset_ms": 22.0,
+      "distance_px": 31.46
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 23,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.536,
+        "click_ms": 52.942,
+        "aim_radius": 1.03
+      },
+      "offset_ms": 11.0,
+      "distance_px": 14.06
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 24,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.707,
+        "lead_ms": 41.409,
+        "head_radius": 1.09
+      },
+      "offset_ms": 15.0,
+      "distance_px": 62.82
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 0,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.152,
+        "lead_ms": 57.601,
+        "head_radius": 0.868
+      },
+      "offset_ms": 43.0,
+      "distance_px": 45.9
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 7,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.899,
+        "lead_ms": 31.18,
+        "head_radius": 1.175
+      },
+      "offset_ms": 52.0,
+      "distance_px": 41.68
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 24,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 1.057,
+        "lead_ms": 30.859,
+        "head_radius": 1.096
+      },
+      "offset_ms": 18.0,
+      "distance_px": 57.68
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 29,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.765,
+        "click_ms": 56.667,
+        "aim_radius": 1.004
+      },
+      "offset_ms": 36.0,
+      "distance_px": 31.46
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 32,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.779,
+        "lead_ms": 31.218,
+        "head_radius": 1.169
+      },
+      "offset_ms": 59.0,
+      "distance_px": 56.31
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 41,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.144,
+        "lead_ms": 42.272,
+        "head_radius": 0.977
+      },
+      "offset_ms": 26.0,
+      "distance_px": 50.23
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 44,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.922,
+        "lead_ms": 38.793,
+        "head_radius": 1.132
+      },
+      "offset_ms": 53.0,
+      "distance_px": 43.24
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 55,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.629,
+        "click_ms": 27.529,
+        "aim_radius": 1.01
+      },
+      "offset_ms": -6.0,
+      "distance_px": 9.08
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 70,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 2.702,
+        "click_ms": 35.486,
+        "aim_radius": 1.042
+      },
+      "offset_ms": 5.0,
+      "distance_px": 10.62
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 0,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.024,
+        "lead_ms": 37.92,
+        "head_radius": 1.017
+      },
+      "offset_ms": 68.0,
+      "distance_px": 67.8
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 1,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.895,
+        "lead_ms": 41.369,
+        "head_radius": 1.026
+      },
+      "offset_ms": 39.0,
+      "distance_px": 41.03
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 27,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.044,
+        "click_ms": 41.154,
+        "aim_radius": 0.936
+      },
+      "offset_ms": 17.0,
+      "distance_px": 5.74
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 31,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.707,
+        "click_ms": 49.812,
+        "aim_radius": 0.992
+      },
+      "offset_ms": 62.0,
+      "distance_px": 9.76
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 44,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.584,
+        "lead_ms": 51.856,
+        "head_radius": 1.125
+      },
+      "offset_ms": 39.0,
+      "distance_px": 74.95
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "training",
+      "object": 45,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.598,
+        "lead_ms": 51.375,
+        "head_radius": 0.89
+      },
+      "offset_ms": 29.0,
+      "distance_px": 48.5
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "frozen validation",
+      "object": 0,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.768,
+        "lead_ms": 47.759,
+        "head_radius": 0.993
+      },
+      "offset_ms": 27.0,
+      "distance_px": 42.41
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "frozen validation",
+      "object": 1,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.768,
+        "lead_ms": 47.759,
+        "head_radius": 0.993
+      },
+      "offset_ms": 42.0,
+      "distance_px": 49.52
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "frozen validation",
+      "object": 2,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.768,
+        "lead_ms": 47.759,
+        "head_radius": 0.993
+      },
+      "offset_ms": 24.0,
+      "distance_px": 63.21
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "frozen validation",
+      "object": 3,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.768,
+        "lead_ms": 47.759,
+        "head_radius": 0.993
+      }
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "frozen validation",
+      "object": 0,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.768,
+        "lead_ms": 47.759,
+        "head_radius": 0.993
+      },
+      "offset_ms": 42.0,
+      "distance_px": 16.99
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "frozen validation",
+      "object": 1,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.768,
+        "lead_ms": 47.759,
+        "head_radius": 0.993
+      },
+      "offset_ms": 31.0,
+      "distance_px": 53.02
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "frozen validation",
+      "object": 2,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.768,
+        "lead_ms": 47.759,
+        "head_radius": 0.993
+      },
+      "offset_ms": 30.0,
+      "distance_px": 67.2
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "frozen validation",
+      "object": 40,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.699,
+        "lead_ms": 42.687,
+        "head_radius": 1.205
+      },
+      "offset_ms": 54.0,
+      "distance_px": 58.39
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "frozen validation",
+      "object": 44,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.699,
+        "lead_ms": 42.687,
+        "head_radius": 1.205
+      },
+      "offset_ms": 62.0,
+      "distance_px": 78.09
+    },
+    {
+      "map": "10e77d29e0a5d2b2c0d69404",
+      "phase": "frozen validation",
+      "object": 45,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.768,
+        "lead_ms": 47.759,
+        "head_radius": 0.993
+      },
+      "offset_ms": 48.0,
+      "distance_px": 22.42
+    },
+    {
+      "map": "4f5830d6194e3f49cee7297b",
+      "phase": "frozen validation",
+      "object": 39,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.316,
+        "click_ms": 40.252,
+        "aim_radius": 0.969
+      },
+      "offset_ms": 56.0,
+      "distance_px": 9.14
+    },
+    {
+      "map": "4f5830d6194e3f49cee7297b",
+      "phase": "frozen validation",
+      "object": 155,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.699,
+        "lead_ms": 42.687,
+        "head_radius": 1.205
+      },
+      "offset_ms": 37.0,
+      "distance_px": 53.34
+    },
+    {
+      "map": "4f5830d6194e3f49cee7297b",
+      "phase": "frozen validation",
+      "object": 156,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.699,
+        "lead_ms": 42.687,
+        "head_radius": 1.205
+      },
+      "offset_ms": 47.0,
+      "distance_px": 65.56
+    },
+    {
+      "map": "4f5830d6194e3f49cee7297b",
+      "phase": "frozen validation",
+      "object": 158,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.699,
+        "lead_ms": 42.687,
+        "head_radius": 1.205
+      },
+      "offset_ms": 28.0,
+      "distance_px": 59.55
+    },
+    {
+      "map": "4f5830d6194e3f49cee7297b",
+      "phase": "frozen validation",
+      "object": 159,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.699,
+        "lead_ms": 42.687,
+        "head_radius": 1.205
+      },
+      "offset_ms": 44.0,
+      "distance_px": 17.87
+    },
+    {
+      "map": "4f5830d6194e3f49cee7297b",
+      "phase": "frozen validation",
+      "object": 197,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.699,
+        "lead_ms": 42.687,
+        "head_radius": 1.205
+      },
+      "offset_ms": 41.0,
+      "distance_px": 92.22
+    },
+    {
+      "map": "4f5830d6194e3f49cee7297b",
+      "phase": "frozen validation",
+      "object": 236,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.768,
+        "lead_ms": 47.759,
+        "head_radius": 0.993
+      },
+      "offset_ms": 59.0,
+      "distance_px": 71.35
+    },
+    {
+      "map": "4f5830d6194e3f49cee7297b",
+      "phase": "frozen validation",
+      "object": 237,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.768,
+        "lead_ms": 47.759,
+        "head_radius": 0.993
+      },
+      "offset_ms": 88.0,
+      "distance_px": 63.6
+    },
+    {
+      "map": "4f5830d6194e3f49cee7297b",
+      "phase": "frozen validation",
+      "object": 272,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.699,
+        "lead_ms": 42.687,
+        "head_radius": 1.205
+      },
+      "offset_ms": 24.0,
+      "distance_px": 69.39
+    },
+    {
+      "map": "4f5830d6194e3f49cee7297b",
+      "phase": "frozen validation",
+      "object": 293,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.316,
+        "click_ms": 40.252,
+        "aim_radius": 0.969
+      },
+      "offset_ms": -8.0,
+      "distance_px": 10.95
+    },
+    {
+      "map": "4f5830d6194e3f49cee7297b",
+      "phase": "frozen validation",
+      "object": 404,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.688,
+        "click_ms": 46.486,
+        "aim_radius": 1.019
+      },
+      "offset_ms": 61.0,
+      "distance_px": 5.84
+    },
+    {
+      "map": "4f5830d6194e3f49cee7297b",
+      "phase": "frozen validation",
+      "object": 432,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.699,
+        "lead_ms": 42.687,
+        "head_radius": 1.205
+      },
+      "offset_ms": 61.0,
+      "distance_px": 82.16
+    },
+    {
+      "map": "4f5830d6194e3f49cee7297b",
+      "phase": "frozen validation",
+      "object": 433,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.699,
+        "lead_ms": 42.687,
+        "head_radius": 1.205
+      },
+      "offset_ms": 63.0,
+      "distance_px": 55.09
+    },
+    {
+      "map": "4f5830d6194e3f49cee7297b",
+      "phase": "frozen validation",
+      "object": 435,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.768,
+        "lead_ms": 47.759,
+        "head_radius": 0.993
+      }
+    },
+    {
+      "map": "4f5830d6194e3f49cee7297b",
+      "phase": "frozen validation",
+      "object": 436,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.688,
+        "click_ms": 46.486,
+        "aim_radius": 1.019
+      },
+      "offset_ms": 41.0,
+      "distance_px": 9.82
+    },
+    {
+      "map": "4f5830d6194e3f49cee7297b",
+      "phase": "frozen validation",
+      "object": 437,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.699,
+        "lead_ms": 42.687,
+        "head_radius": 1.205
+      },
+      "offset_ms": 40.0,
+      "distance_px": 76.59
+    },
+    {
+      "map": "4f5830d6194e3f49cee7297b",
+      "phase": "frozen validation",
+      "object": 444,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.699,
+        "lead_ms": 42.687,
+        "head_radius": 1.205
+      },
+      "offset_ms": 51.0,
+      "distance_px": 89.23
+    },
+    {
+      "map": "4f5830d6194e3f49cee7297b",
+      "phase": "frozen validation",
+      "object": 458,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.699,
+        "lead_ms": 42.687,
+        "head_radius": 1.205
+      },
+      "offset_ms": 137.0,
+      "distance_px": 68.67
+    },
+    {
+      "map": "4f5830d6194e3f49cee7297b",
+      "phase": "frozen validation",
+      "object": 459,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.699,
+        "lead_ms": 42.687,
+        "head_radius": 1.205
+      }
+    },
+    {
+      "map": "4f5830d6194e3f49cee7297b",
+      "phase": "frozen validation",
+      "object": 460,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.768,
+        "lead_ms": 47.759,
+        "head_radius": 0.993
+      }
+    },
+    {
+      "map": "4f5830d6194e3f49cee7297b",
+      "phase": "frozen validation",
+      "object": 0,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.768,
+        "lead_ms": 47.759,
+        "head_radius": 0.993
+      },
+      "offset_ms": 41.0,
+      "distance_px": 22.33
+    },
+    {
+      "map": "4f5830d6194e3f49cee7297b",
+      "phase": "frozen validation",
+      "object": 2,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.768,
+        "lead_ms": 47.759,
+        "head_radius": 0.993
+      },
+      "offset_ms": 36.0,
+      "distance_px": 37.69
+    },
+    {
+      "map": "4f5830d6194e3f49cee7297b",
+      "phase": "frozen validation",
+      "object": 7,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.699,
+        "lead_ms": 42.687,
+        "head_radius": 1.205
+      },
+      "offset_ms": 77.0,
+      "distance_px": 57.42
+    },
+    {
+      "map": "4f5830d6194e3f49cee7297b",
+      "phase": "frozen validation",
+      "object": 29,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 2.688,
+        "click_ms": 46.486,
+        "aim_radius": 1.019
+      },
+      "offset_ms": -5.0,
+      "distance_px": 3.83
+    },
+    {
+      "map": "4f5830d6194e3f49cee7297b",
+      "phase": "frozen validation",
+      "object": 43,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.316,
+        "click_ms": 40.252,
+        "aim_radius": 0.969
+      },
+      "offset_ms": 40.0,
+      "distance_px": 4.09
+    },
+    {
+      "map": "4f5830d6194e3f49cee7297b",
+      "phase": "frozen validation",
+      "object": 63,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.768,
+        "lead_ms": 47.759,
+        "head_radius": 0.993
+      },
+      "offset_ms": 46.0,
+      "distance_px": 21.95
+    },
+    {
+      "map": "4f5830d6194e3f49cee7297b",
+      "phase": "frozen validation",
+      "object": 71,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.768,
+        "lead_ms": 47.759,
+        "head_radius": 0.993
+      },
+      "offset_ms": 31.0,
+      "distance_px": 40.21
+    },
+    {
+      "map": "4f5830d6194e3f49cee7297b",
+      "phase": "frozen validation",
+      "object": 153,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.699,
+        "lead_ms": 42.687,
+        "head_radius": 1.205
+      },
+      "offset_ms": 52.0,
+      "distance_px": 35.15
+    },
+    {
+      "map": "4f5830d6194e3f49cee7297b",
+      "phase": "frozen validation",
+      "object": 157,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.699,
+        "lead_ms": 42.687,
+        "head_radius": 1.205
+      },
+      "offset_ms": 39.0,
+      "distance_px": 53.53
+    },
+    {
+      "map": "4f5830d6194e3f49cee7297b",
+      "phase": "frozen validation",
+      "object": 158,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.699,
+        "lead_ms": 42.687,
+        "head_radius": 1.205
+      }
+    },
+    {
+      "map": "4f5830d6194e3f49cee7297b",
+      "phase": "frozen validation",
+      "object": 160,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.699,
+        "lead_ms": 42.687,
+        "head_radius": 1.205
+      },
+      "offset_ms": 21.0,
+      "distance_px": 47.67
+    },
+    {
+      "map": "4f5830d6194e3f49cee7297b",
+      "phase": "frozen validation",
+      "object": 162,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.699,
+        "lead_ms": 42.687,
+        "head_radius": 1.205
+      },
+      "offset_ms": 67.0,
+      "distance_px": 50.06
+    },
+    {
+      "map": "4f5830d6194e3f49cee7297b",
+      "phase": "frozen validation",
+      "object": 169,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.699,
+        "lead_ms": 42.687,
+        "head_radius": 1.205
+      },
+      "offset_ms": 69.0,
+      "distance_px": 46.45
+    },
+    {
+      "map": "4f5830d6194e3f49cee7297b",
+      "phase": "frozen validation",
+      "object": 170,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.699,
+        "lead_ms": 42.687,
+        "head_radius": 1.205
+      },
+      "offset_ms": 46.0,
+      "distance_px": 6.0
+    },
+    {
+      "map": "4f5830d6194e3f49cee7297b",
+      "phase": "frozen validation",
+      "object": 177,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.699,
+        "lead_ms": 42.687,
+        "head_radius": 1.205
+      },
+      "offset_ms": 42.0,
+      "distance_px": 32.45
+    },
+    {
+      "map": "4f5830d6194e3f49cee7297b",
+      "phase": "frozen validation",
+      "object": 178,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.699,
+        "lead_ms": 42.687,
+        "head_radius": 1.205
+      },
+      "offset_ms": 48.0,
+      "distance_px": 32.08
+    },
+    {
+      "map": "4f5830d6194e3f49cee7297b",
+      "phase": "frozen validation",
+      "object": 188,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.699,
+        "lead_ms": 42.687,
+        "head_radius": 1.205
+      },
+      "offset_ms": 66.0,
+      "distance_px": 62.47
+    },
+    {
+      "map": "4f5830d6194e3f49cee7297b",
+      "phase": "frozen validation",
+      "object": 195,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.699,
+        "lead_ms": 42.687,
+        "head_radius": 1.205
+      },
+      "offset_ms": 43.0,
+      "distance_px": 43.62
+    },
+    {
+      "map": "4f5830d6194e3f49cee7297b",
+      "phase": "frozen validation",
+      "object": 196,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.699,
+        "lead_ms": 42.687,
+        "head_radius": 1.205
+      }
+    },
+    {
+      "map": "4f5830d6194e3f49cee7297b",
+      "phase": "frozen validation",
+      "object": 198,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.699,
+        "lead_ms": 42.687,
+        "head_radius": 1.205
+      },
+      "offset_ms": 23.0,
+      "distance_px": 64.64
+    },
+    {
+      "map": "4f5830d6194e3f49cee7297b",
+      "phase": "frozen validation",
+      "object": 199,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.699,
+        "lead_ms": 42.687,
+        "head_radius": 1.205
+      },
+      "offset_ms": 42.0,
+      "distance_px": 63.68
+    },
+    {
+      "map": "4f5830d6194e3f49cee7297b",
+      "phase": "frozen validation",
+      "object": 216,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.699,
+        "lead_ms": 42.687,
+        "head_radius": 1.205
+      },
+      "offset_ms": 5.0,
+      "distance_px": 34.46
+    },
+    {
+      "map": "4f5830d6194e3f49cee7297b",
+      "phase": "frozen validation",
+      "object": 217,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.768,
+        "lead_ms": 47.759,
+        "head_radius": 0.993
+      },
+      "offset_ms": 10.0,
+      "distance_px": 33.1
+    },
+    {
+      "map": "4f5830d6194e3f49cee7297b",
+      "phase": "frozen validation",
+      "object": 218,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.768,
+        "lead_ms": 47.759,
+        "head_radius": 0.993
+      },
+      "offset_ms": 25.0,
+      "distance_px": 24.84
+    },
+    {
+      "map": "a9a8ca77632052851a4931a9",
+      "phase": "frozen validation",
+      "object": 0,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.738,
+        "lead_ms": 48.316,
+        "head_radius": 1.039
+      },
+      "offset_ms": 17.0,
+      "distance_px": 48.37
+    },
+    {
+      "map": "a9a8ca77632052851a4931a9",
+      "phase": "frozen validation",
+      "object": 1,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.677,
+        "lead_ms": 43.106,
+        "head_radius": 1.239
+      },
+      "offset_ms": 32.0,
+      "distance_px": 46.87
+    },
+    {
+      "map": "a9a8ca77632052851a4931a9",
+      "phase": "frozen validation",
+      "object": 3,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.738,
+        "lead_ms": 48.316,
+        "head_radius": 1.039
+      },
+      "offset_ms": 30.0,
+      "distance_px": 25.1
+    },
+    {
+      "map": "a9a8ca77632052851a4931a9",
+      "phase": "frozen validation",
+      "object": 6,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.738,
+        "lead_ms": 48.316,
+        "head_radius": 1.039
+      },
+      "offset_ms": 14.0,
+      "distance_px": 54.94
+    },
+    {
+      "map": "a9a8ca77632052851a4931a9",
+      "phase": "frozen validation",
+      "object": 27,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 2.316,
+        "click_ms": 40.252,
+        "aim_radius": 0.969
+      },
+      "offset_ms": 60.0,
+      "distance_px": 0.59
+    },
+    {
+      "map": "a9a8ca77632052851a4931a9",
+      "phase": "frozen validation",
+      "object": 28,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.738,
+        "lead_ms": 48.316,
+        "head_radius": 1.039
+      },
+      "offset_ms": 41.0,
+      "distance_px": 39.39
+    },
+    {
+      "map": "a9a8ca77632052851a4931a9",
+      "phase": "training",
+      "object": 0,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.762,
+        "lead_ms": 52.225,
+        "head_radius": 1.039
+      },
+      "offset_ms": 19.0,
+      "distance_px": 41.89
+    },
+    {
+      "map": "a9a8ca77632052851a4931a9",
+      "phase": "training",
+      "object": 1,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.584,
+        "lead_ms": 44.965,
+        "head_radius": 1.19
+      },
+      "offset_ms": 21.0,
+      "distance_px": 58.53
+    },
+    {
+      "map": "a9a8ca77632052851a4931a9",
+      "phase": "training",
+      "object": 4,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.015,
+        "lead_ms": 48.578,
+        "head_radius": 1.218
+      },
+      "offset_ms": 36.0,
+      "distance_px": 26.18
+    },
+    {
+      "map": "a9a8ca77632052851a4931a9",
+      "phase": "training",
+      "object": 5,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.907,
+        "lead_ms": 36.855,
+        "head_radius": 1.116
+      },
+      "offset_ms": 42.0,
+      "distance_px": 36.51
+    },
+    {
+      "map": "a9a8ca77632052851a4931a9",
+      "phase": "training",
+      "object": 6,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.936,
+        "lead_ms": 38.576,
+        "head_radius": 1.098
+      },
+      "offset_ms": 12.0,
+      "distance_px": 33.33
+    },
+    {
+      "map": "a9a8ca77632052851a4931a9",
+      "phase": "training",
+      "object": 1,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.85,
+        "lead_ms": 33.07,
+        "head_radius": 1.312
+      },
+      "offset_ms": 58.0,
+      "distance_px": 52.88
+    },
+    {
+      "map": "a9a8ca77632052851a4931a9",
+      "phase": "training",
+      "object": 3,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.69,
+        "lead_ms": 50.482,
+        "head_radius": 1.006
+      },
+      "offset_ms": 44.0,
+      "distance_px": 24.43
+    },
+    {
+      "map": "a9a8ca77632052851a4931a9",
+      "phase": "training",
+      "object": 4,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.735,
+        "lead_ms": 40.766,
+        "head_radius": 1.32
+      },
+      "offset_ms": 62.0,
+      "distance_px": 53.7
+    },
+    {
+      "map": "a9a8ca77632052851a4931a9",
+      "phase": "training",
+      "object": 5,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.705,
+        "lead_ms": 34.102,
+        "head_radius": 1.065
+      },
+      "offset_ms": 51.0,
+      "distance_px": 68.23
+    },
+    {
+      "map": "a9a8ca77632052851a4931a9",
+      "phase": "training",
+      "object": 6,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.67,
+        "lead_ms": 36.849,
+        "head_radius": 0.997
+      }
+    },
+    {
+      "map": "a9a8ca77632052851a4931a9",
+      "phase": "training",
+      "object": 0,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.66,
+        "lead_ms": 28.286,
+        "head_radius": 1.019
+      },
+      "offset_ms": 36.0,
+      "distance_px": 43.2
+    },
+    {
+      "map": "a9a8ca77632052851a4931a9",
+      "phase": "training",
+      "object": 1,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.688,
+        "lead_ms": 23.125,
+        "head_radius": 1.264
+      },
+      "offset_ms": 77.0,
+      "distance_px": 45.13
+    },
+    {
+      "map": "a9a8ca77632052851a4931a9",
+      "phase": "training",
+      "object": 3,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.731,
+        "lead_ms": 10.833,
+        "head_radius": 1.046
+      },
+      "offset_ms": 67.0,
+      "distance_px": 13.64
+    },
+    {
+      "map": "a9a8ca77632052851a4931a9",
+      "phase": "training",
+      "object": 4,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.892,
+        "lead_ms": 7.92,
+        "head_radius": 1.119
+      },
+      "offset_ms": 85.0,
+      "distance_px": 53.24
+    },
+    {
+      "map": "a9a8ca77632052851a4931a9",
+      "phase": "training",
+      "object": 5,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.584,
+        "lead_ms": 33.358,
+        "head_radius": 1.026
+      },
+      "offset_ms": 116.0,
+      "distance_px": 69.42
+    },
+    {
+      "map": "a9a8ca77632052851a4931a9",
+      "phase": "training",
+      "object": 6,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.584,
+        "lead_ms": 26.247,
+        "head_radius": 1.057
+      },
+      "offset_ms": 72.0,
+      "distance_px": 75.86
+    },
+    {
+      "map": "a9a8ca77632052851a4931a9",
+      "phase": "training",
+      "object": 1,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.652,
+        "lead_ms": 19.307,
+        "head_radius": 1.221
+      },
+      "offset_ms": 83.0,
+      "distance_px": 67.22
+    },
+    {
+      "map": "a9a8ca77632052851a4931a9",
+      "phase": "training",
+      "object": 4,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.597,
+        "lead_ms": 13.698,
+        "head_radius": 1.139
+      },
+      "offset_ms": 71.0,
+      "distance_px": 37.23
+    },
+    {
+      "map": "a9a8ca77632052851a4931a9",
+      "phase": "training",
+      "object": 5,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.854,
+        "lead_ms": 7.999,
+        "head_radius": 0.942
+      },
+      "offset_ms": 55.0,
+      "distance_px": 24.92
+    },
+    {
+      "map": "a9a8ca77632052851a4931a9",
+      "phase": "training",
+      "object": 6,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 1.156,
+        "lead_ms": 18.563,
+        "head_radius": 0.954
+      },
+      "offset_ms": 57.0,
+      "distance_px": 36.34
+    },
+    {
+      "map": "a9a8ca77632052851a4931a9",
+      "phase": "frozen validation",
+      "object": 1,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.748,
+        "lead_ms": 8.445,
+        "head_radius": 1.125
+      },
+      "offset_ms": 58.0,
+      "distance_px": 56.83
+    },
+    {
+      "map": "a9a8ca77632052851a4931a9",
+      "phase": "frozen validation",
+      "object": 3,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.938,
+        "lead_ms": 12.884,
+        "head_radius": 0.934
+      },
+      "offset_ms": 78.0,
+      "distance_px": 18.25
+    },
+    {
+      "map": "a9a8ca77632052851a4931a9",
+      "phase": "frozen validation",
+      "object": 4,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.748,
+        "lead_ms": 8.445,
+        "head_radius": 1.125
+      },
+      "offset_ms": 17.0,
+      "distance_px": 56.98
+    },
+    {
+      "map": "a9a8ca77632052851a4931a9",
+      "phase": "frozen validation",
+      "object": 5,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.938,
+        "lead_ms": 12.884,
+        "head_radius": 0.934
+      },
+      "offset_ms": 48.0,
+      "distance_px": 38.74
+    },
+    {
+      "map": "a9a8ca77632052851a4931a9",
+      "phase": "frozen validation",
+      "object": 6,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.938,
+        "lead_ms": 12.884,
+        "head_radius": 0.934
+      },
+      "offset_ms": 43.0,
+      "distance_px": 61.38
+    },
+    {
+      "map": "4b2b2b3e50b365e529791f58",
+      "phase": "frozen validation",
+      "object": 1,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.688,
+        "click_ms": 46.486,
+        "aim_radius": 1.019
+      },
+      "offset_ms": 51.0,
+      "distance_px": 3.61
+    },
+    {
+      "map": "4779049155a65807c6012b35",
+      "phase": "frozen validation",
+      "object": 2,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.938,
+        "lead_ms": 12.884,
+        "head_radius": 0.934
+      },
+      "offset_ms": 44.0,
+      "distance_px": 13.15
+    },
+    {
+      "map": "4779049155a65807c6012b35",
+      "phase": "frozen validation",
+      "object": 3,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.938,
+        "lead_ms": 12.884,
+        "head_radius": 0.934
+      },
+      "offset_ms": 34.0,
+      "distance_px": 27.72
+    },
+    {
+      "map": "4779049155a65807c6012b35",
+      "phase": "frozen validation",
+      "object": 6,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 2.688,
+        "click_ms": 46.486,
+        "aim_radius": 1.019
+      },
+      "offset_ms": 68.0,
+      "distance_px": 8.71
+    },
+    {
+      "map": "4779049155a65807c6012b35",
+      "phase": "frozen validation",
+      "object": 15,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 2.688,
+        "click_ms": 46.486,
+        "aim_radius": 1.019
+      },
+      "offset_ms": 53.0,
+      "distance_px": 9.28
+    },
+    {
+      "map": "4779049155a65807c6012b35",
+      "phase": "frozen validation",
+      "object": 17,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 2.688,
+        "click_ms": 46.486,
+        "aim_radius": 1.019
+      },
+      "offset_ms": 73.0,
+      "distance_px": 7.41
+    },
+    {
+      "map": "4779049155a65807c6012b35",
+      "phase": "frozen validation",
+      "object": 18,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.938,
+        "lead_ms": 12.884,
+        "head_radius": 0.934
+      },
+      "offset_ms": 24.0,
+      "distance_px": 17.3
+    },
+    {
+      "map": "4779049155a65807c6012b35",
+      "phase": "training",
+      "object": 0,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 1.121,
+        "lead_ms": 15.063,
+        "head_radius": 0.902
+      },
+      "offset_ms": 111.0,
+      "distance_px": 44.11
+    },
+    {
+      "map": "4779049155a65807c6012b35",
+      "phase": "training",
+      "object": 1,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 2.766,
+        "click_ms": 43.32,
+        "aim_radius": 0.926
+      },
+      "offset_ms": 55.0,
+      "distance_px": 20.32
+    },
+    {
+      "map": "4779049155a65807c6012b35",
+      "phase": "training",
+      "object": 2,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.723,
+        "lead_ms": 2.757,
+        "head_radius": 0.997
+      },
+      "offset_ms": 105.0,
+      "distance_px": 30.74
+    },
+    {
+      "map": "4779049155a65807c6012b35",
+      "phase": "training",
+      "object": 3,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.584,
+        "lead_ms": 9.018,
+        "head_radius": 0.969
+      },
+      "offset_ms": 56.0,
+      "distance_px": 32.72
+    },
+    {
+      "map": "4779049155a65807c6012b35",
+      "phase": "training",
+      "object": 6,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.766,
+        "click_ms": 45.557,
+        "aim_radius": 1.013
+      },
+      "offset_ms": 11.0,
+      "distance_px": 7.5
+    },
+    {
+      "map": "4779049155a65807c6012b35",
+      "phase": "training",
+      "object": 11,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 2.766,
+        "click_ms": 48.608,
+        "aim_radius": 1.042
+      },
+      "offset_ms": 10.0,
+      "distance_px": 8.63
+    },
+    {
+      "map": "4779049155a65807c6012b35",
+      "phase": "training",
+      "object": 2,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.584,
+        "lead_ms": 16.869,
+        "head_radius": 1.023
+      },
+      "offset_ms": 40.0,
+      "distance_px": 17.5
+    },
+    {
+      "map": "4779049155a65807c6012b35",
+      "phase": "training",
+      "object": 3,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.584,
+        "lead_ms": 9.835,
+        "head_radius": 0.991
+      },
+      "offset_ms": 10.0,
+      "distance_px": 61.45
+    },
+    {
+      "map": "4779049155a65807c6012b35",
+      "phase": "training",
+      "object": 6,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.486,
+        "click_ms": 41.822,
+        "aim_radius": 0.992
+      },
+      "offset_ms": 9.0,
+      "distance_px": 4.75
+    },
+    {
+      "map": "4779049155a65807c6012b35",
+      "phase": "training",
+      "object": 14,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.687,
+        "click_ms": 42.136,
+        "aim_radius": 0.989
+      },
+      "offset_ms": 34.0,
+      "distance_px": 12.35
+    },
+    {
+      "map": "4779049155a65807c6012b35",
+      "phase": "training",
+      "object": 15,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.585,
+        "click_ms": 44.316,
+        "aim_radius": 0.99
+      },
+      "offset_ms": 50.0,
+      "distance_px": 10.15
+    },
+    {
+      "map": "4779049155a65807c6012b35",
+      "phase": "training",
+      "object": 17,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.679,
+        "click_ms": 37.79,
+        "aim_radius": 1.042
+      },
+      "offset_ms": 39.0,
+      "distance_px": 9.27
+    },
+    {
+      "map": "4779049155a65807c6012b35",
+      "phase": "training",
+      "object": 18,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.895,
+        "lead_ms": 1.425,
+        "head_radius": 0.911
+      },
+      "offset_ms": 26.0,
+      "distance_px": 13.79
+    },
+    {
+      "map": "4779049155a65807c6012b35",
+      "phase": "training",
+      "object": 2,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.843,
+        "lead_ms": 4.132,
+        "head_radius": 0.88
+      },
+      "offset_ms": 73.0,
+      "distance_px": 5.99
+    },
+    {
+      "map": "4779049155a65807c6012b35",
+      "phase": "training",
+      "object": 3,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.919,
+        "lead_ms": 11.204,
+        "head_radius": 0.892
+      },
+      "offset_ms": 49.0,
+      "distance_px": 18.4
+    },
+    {
+      "map": "4779049155a65807c6012b35",
+      "phase": "training",
+      "object": 6,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 2.766,
+        "click_ms": 30.307,
+        "aim_radius": 1.021
+      }
+    },
+    {
+      "map": "4779049155a65807c6012b35",
+      "phase": "training",
+      "object": 10,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.726,
+        "lead_ms": 3.196,
+        "head_radius": 0.85
+      },
+      "offset_ms": 63.0,
+      "distance_px": 24.17
+    },
+    {
+      "map": "4779049155a65807c6012b35",
+      "phase": "training",
+      "object": 11,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 2.392,
+        "click_ms": 56.143,
+        "aim_radius": 1.024
+      },
+      "offset_ms": 66.0,
+      "distance_px": 4.95
+    },
+    {
+      "map": "4779049155a65807c6012b35",
+      "phase": "training",
+      "object": 14,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.326,
+        "click_ms": 56.203,
+        "aim_radius": 1.03
+      },
+      "offset_ms": -11.0,
+      "distance_px": 1.37
+    },
+    {
+      "map": "4779049155a65807c6012b35",
+      "phase": "training",
+      "object": 15,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.535,
+        "click_ms": 55.202,
+        "aim_radius": 0.999
+      },
+      "offset_ms": 16.0,
+      "distance_px": 8.81
+    },
+    {
+      "map": "4779049155a65807c6012b35",
+      "phase": "training",
+      "object": 17,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.325,
+        "click_ms": 63.64,
+        "aim_radius": 1.04
+      },
+      "offset_ms": 41.0,
+      "distance_px": 9.72
+    },
+    {
+      "map": "4779049155a65807c6012b35",
+      "phase": "training",
+      "object": 18,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.799,
+        "lead_ms": 13.656,
+        "head_radius": 0.814
+      },
+      "offset_ms": 74.0,
+      "distance_px": 46.39
+    },
+    {
+      "map": "49ab3571f4cb50efaa78a725",
+      "phase": "frozen validation",
+      "object": 0,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.891,
+        "lead_ms": 7.307,
+        "head_radius": 0.879
+      },
+      "offset_ms": 77.0,
+      "distance_px": 22.86
+    },
+    {
+      "map": "49ab3571f4cb50efaa78a725",
+      "phase": "frozen validation",
+      "object": 2,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.891,
+        "lead_ms": 7.307,
+        "head_radius": 0.879
+      },
+      "offset_ms": 19.0,
+      "distance_px": 18.4
+    },
+    {
+      "map": "49ab3571f4cb50efaa78a725",
+      "phase": "frozen validation",
+      "object": 10,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.891,
+        "lead_ms": 7.307,
+        "head_radius": 0.879
+      },
+      "offset_ms": 29.0,
+      "distance_px": 13.24
+    },
+    {
+      "map": "49ab3571f4cb50efaa78a725",
+      "phase": "frozen validation",
+      "object": 11,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.891,
+        "lead_ms": 7.307,
+        "head_radius": 0.879
+      },
+      "offset_ms": 36.0,
+      "distance_px": 18.24
+    },
+    {
+      "map": "49ab3571f4cb50efaa78a725",
+      "phase": "frozen validation",
+      "object": 12,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.891,
+        "lead_ms": 7.307,
+        "head_radius": 0.879
+      },
+      "offset_ms": 21.0,
+      "distance_px": 9.22
+    },
+    {
+      "map": "49ab3571f4cb50efaa78a725",
+      "phase": "frozen validation",
+      "object": 17,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.713,
+        "lead_ms": 5.475,
+        "head_radius": 1.083
+      },
+      "offset_ms": 45.0,
+      "distance_px": 15.46
+    },
+    {
+      "map": "49ab3571f4cb50efaa78a725",
+      "phase": "frozen validation",
+      "object": 27,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.891,
+        "lead_ms": 7.307,
+        "head_radius": 0.879
+      },
+      "offset_ms": 49.0,
+      "distance_px": 10.62
+    },
+    {
+      "map": "49ab3571f4cb50efaa78a725",
+      "phase": "frozen validation",
+      "object": 28,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.891,
+        "lead_ms": 7.307,
+        "head_radius": 0.879
+      },
+      "offset_ms": 31.0,
+      "distance_px": 8.96
+    },
+    {
+      "map": "49ab3571f4cb50efaa78a725",
+      "phase": "frozen validation",
+      "object": 39,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 1.992,
+        "click_ms": 47.062,
+        "aim_radius": 0.969
+      },
+      "offset_ms": 49.0,
+      "distance_px": 2.43
+    },
+    {
+      "map": "49ab3571f4cb50efaa78a725",
+      "phase": "frozen validation",
+      "object": 40,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.891,
+        "lead_ms": 7.307,
+        "head_radius": 0.879
+      },
+      "offset_ms": 16.0,
+      "distance_px": 9.2
+    },
+    {
+      "map": "49ab3571f4cb50efaa78a725",
+      "phase": "frozen validation",
+      "object": 41,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.891,
+        "lead_ms": 7.307,
+        "head_radius": 0.879
+      },
+      "offset_ms": 57.0,
+      "distance_px": 31.05
+    },
+    {
+      "map": "49ab3571f4cb50efaa78a725",
+      "phase": "frozen validation",
+      "object": 50,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.713,
+        "lead_ms": 5.475,
+        "head_radius": 1.083
+      },
+      "offset_ms": 117.0,
+      "distance_px": 65.88
+    },
+    {
+      "map": "49ab3571f4cb50efaa78a725",
+      "phase": "frozen validation",
+      "object": 52,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.425,
+        "click_ms": 55.566,
+        "aim_radius": 1.019
+      },
+      "offset_ms": 10.0,
+      "distance_px": 9.46
+    },
+    {
+      "map": "49ab3571f4cb50efaa78a725",
+      "phase": "frozen validation",
+      "object": 53,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.713,
+        "lead_ms": 5.475,
+        "head_radius": 1.083
+      },
+      "offset_ms": 56.0,
+      "distance_px": 9.24
+    },
+    {
+      "map": "49ab3571f4cb50efaa78a725",
+      "phase": "frozen validation",
+      "object": 54,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.891,
+        "lead_ms": 7.307,
+        "head_radius": 0.879
+      },
+      "offset_ms": 37.0,
+      "distance_px": 17.45
+    },
+    {
+      "map": "49ab3571f4cb50efaa78a725",
+      "phase": "frozen validation",
+      "object": 64,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.713,
+        "lead_ms": 5.475,
+        "head_radius": 1.083
+      },
+      "offset_ms": 39.0,
+      "distance_px": 78.76
+    },
+    {
+      "map": "49ab3571f4cb50efaa78a725",
+      "phase": "training",
+      "object": 0,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 1.026,
+        "lead_ms": 6.538,
+        "head_radius": 0.912
+      },
+      "offset_ms": 60.0,
+      "distance_px": 15.71
+    },
+    {
+      "map": "49ab3571f4cb50efaa78a725",
+      "phase": "training",
+      "object": 8,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.646,
+        "lead_ms": 21.267,
+        "head_radius": 1.101
+      },
+      "offset_ms": 36.0,
+      "distance_px": 29.08
+    },
+    {
+      "map": "49ab3571f4cb50efaa78a725",
+      "phase": "training",
+      "object": 11,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.779,
+        "lead_ms": 16.832,
+        "head_radius": 0.918
+      },
+      "offset_ms": 15.0,
+      "distance_px": 14.87
+    },
+    {
+      "map": "49ab3571f4cb50efaa78a725",
+      "phase": "training",
+      "object": 12,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.618,
+        "lead_ms": 16.102,
+        "head_radius": 0.875
+      },
+      "offset_ms": 6.0,
+      "distance_px": 7.45
+    },
+    {
+      "map": "49ab3571f4cb50efaa78a725",
+      "phase": "training",
+      "object": 18,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.686,
+        "lead_ms": 15.546,
+        "head_radius": 0.848
+      },
+      "offset_ms": 25.0,
+      "distance_px": 1.39
+    },
+    {
+      "map": "49ab3571f4cb50efaa78a725",
+      "phase": "training",
+      "object": 19,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.84,
+        "lead_ms": 18.154,
+        "head_radius": 0.803
+      },
+      "offset_ms": 73.0,
+      "distance_px": 30.13
+    },
+    {
+      "map": "49ab3571f4cb50efaa78a725",
+      "phase": "training",
+      "object": 25,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.786,
+        "lead_ms": 13.373,
+        "head_radius": 1.098
+      },
+      "offset_ms": 79.0,
+      "distance_px": 21.26
+    },
+    {
+      "map": "49ab3571f4cb50efaa78a725",
+      "phase": "training",
+      "object": 26,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.639,
+        "lead_ms": 14.56,
+        "head_radius": 0.862
+      },
+      "offset_ms": 46.0,
+      "distance_px": 48.89
+    },
+    {
+      "map": "49ab3571f4cb50efaa78a725",
+      "phase": "training",
+      "object": 27,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.584,
+        "lead_ms": 5.393,
+        "head_radius": 0.851
+      },
+      "offset_ms": 47.0,
+      "distance_px": 10.41
+    },
+    {
+      "map": "49ab3571f4cb50efaa78a725",
+      "phase": "training",
+      "object": 40,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.592,
+        "lead_ms": 1.425,
+        "head_radius": 0.894
+      },
+      "offset_ms": 34.0,
+      "distance_px": 7.04
+    },
+    {
+      "map": "49ab3571f4cb50efaa78a725",
+      "phase": "training",
+      "object": 50,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.772,
+        "lead_ms": 1.425,
+        "head_radius": 1.071
+      },
+      "offset_ms": 61.0,
+      "distance_px": 70.52
+    },
+    {
+      "map": "49ab3571f4cb50efaa78a725",
+      "phase": "training",
+      "object": 53,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.794,
+        "lead_ms": 7.183,
+        "head_radius": 1.147
+      },
+      "offset_ms": 43.0,
+      "distance_px": 37.97
+    },
+    {
+      "map": "49ab3571f4cb50efaa78a725",
+      "phase": "training",
+      "object": 54,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.592,
+        "lead_ms": 9.475,
+        "head_radius": 1.006
+      },
+      "offset_ms": 12.0,
+      "distance_px": 7.06
+    },
+    {
+      "map": "49ab3571f4cb50efaa78a725",
+      "phase": "training",
+      "object": 0,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.616,
+        "lead_ms": 1.425,
+        "head_radius": 0.945
+      },
+      "offset_ms": 65.0,
+      "distance_px": 12.76
+    },
+    {
+      "map": "49ab3571f4cb50efaa78a725",
+      "phase": "training",
+      "object": 1,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.605,
+        "lead_ms": 11.387,
+        "head_radius": 0.965
+      },
+      "offset_ms": 61.0,
+      "distance_px": 4.02
+    },
+    {
+      "map": "49ab3571f4cb50efaa78a725",
+      "phase": "training",
+      "object": 2,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.722,
+        "lead_ms": 5.626,
+        "head_radius": 0.935
+      }
+    },
+    {
+      "map": "49ab3571f4cb50efaa78a725",
+      "phase": "training",
+      "object": 8,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.738,
+        "lead_ms": 9.431,
+        "head_radius": 1.218
+      },
+      "offset_ms": 81.0,
+      "distance_px": 27.01
+    },
+    {
+      "map": "49ab3571f4cb50efaa78a725",
+      "phase": "training",
+      "object": 9,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.628,
+        "lead_ms": 15.542,
+        "head_radius": 1.056
+      },
+      "offset_ms": 68.0,
+      "distance_px": 73.24
+    },
+    {
+      "map": "49ab3571f4cb50efaa78a725",
+      "phase": "training",
+      "object": 10,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.611,
+        "lead_ms": 17.684,
+        "head_radius": 1.016
+      },
+      "offset_ms": 50.0,
+      "distance_px": 22.89
+    },
+    {
+      "map": "49ab3571f4cb50efaa78a725",
+      "phase": "training",
+      "object": 11,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.584,
+        "lead_ms": 16.261,
+        "head_radius": 1.034
+      },
+      "offset_ms": 42.0,
+      "distance_px": 15.89
+    },
+    {
+      "map": "49ab3571f4cb50efaa78a725",
+      "phase": "training",
+      "object": 18,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.796,
+        "lead_ms": 17.198,
+        "head_radius": 1.091
+      },
+      "offset_ms": 50.0,
+      "distance_px": 38.05
+    },
+    {
+      "map": "49ab3571f4cb50efaa78a725",
+      "phase": "training",
+      "object": 19,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.757,
+        "lead_ms": 9.296,
+        "head_radius": 1.045
+      },
+      "offset_ms": 20.0,
+      "distance_px": 60.5
+    },
+    {
+      "map": "49ab3571f4cb50efaa78a725",
+      "phase": "training",
+      "object": 27,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.584,
+        "lead_ms": 28.251,
+        "head_radius": 1.03
+      },
+      "offset_ms": 37.0,
+      "distance_px": 16.49
+    },
+    {
+      "map": "49ab3571f4cb50efaa78a725",
+      "phase": "training",
+      "object": 28,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.745,
+        "lead_ms": 24.647,
+        "head_radius": 0.998
+      },
+      "offset_ms": 40.0,
+      "distance_px": 11.31
+    },
+    {
+      "map": "49ab3571f4cb50efaa78a725",
+      "phase": "training",
+      "object": 40,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.584,
+        "lead_ms": 28.758,
+        "head_radius": 1.009
+      },
+      "offset_ms": 81.0,
+      "distance_px": 68.56
+    },
+    {
+      "map": "49ab3571f4cb50efaa78a725",
+      "phase": "training",
+      "object": 41,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.716,
+        "lead_ms": 27.662,
+        "head_radius": 1.004
+      }
+    },
+    {
+      "map": "49ab3571f4cb50efaa78a725",
+      "phase": "training",
+      "object": 53,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.584,
+        "lead_ms": 26.013,
+        "head_radius": 1.153
+      },
+      "offset_ms": 38.0,
+      "distance_px": 21.31
+    },
+    {
+      "map": "49ab3571f4cb50efaa78a725",
+      "phase": "training",
+      "object": 0,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.67,
+        "lead_ms": 25.337,
+        "head_radius": 0.978
+      },
+      "offset_ms": 61.0,
+      "distance_px": 6.9
+    },
+    {
+      "map": "49ab3571f4cb50efaa78a725",
+      "phase": "training",
+      "object": 2,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.681,
+        "lead_ms": 22.81,
+        "head_radius": 0.977
+      },
+      "offset_ms": 76.0,
+      "distance_px": 68.49
+    },
+    {
+      "map": "49ab3571f4cb50efaa78a725",
+      "phase": "training",
+      "object": 10,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.626,
+        "lead_ms": 8.579,
+        "head_radius": 0.939
+      },
+      "offset_ms": 86.0,
+      "distance_px": 38.82
+    },
+    {
+      "map": "49ab3571f4cb50efaa78a725",
+      "phase": "training",
+      "object": 11,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.629,
+        "lead_ms": 14.502,
+        "head_radius": 0.884
+      },
+      "offset_ms": 45.0,
+      "distance_px": 20.04
+    },
+    {
+      "map": "49ab3571f4cb50efaa78a725",
+      "phase": "training",
+      "object": 12,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.669,
+        "lead_ms": 18.708,
+        "head_radius": 0.923
+      },
+      "offset_ms": 39.0,
+      "distance_px": 4.62
+    },
+    {
+      "map": "49ab3571f4cb50efaa78a725",
+      "phase": "training",
+      "object": 19,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.596,
+        "lead_ms": 28.817,
+        "head_radius": 0.844
+      }
+    },
+    {
+      "map": "49ab3571f4cb50efaa78a725",
+      "phase": "training",
+      "object": 27,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.905,
+        "lead_ms": 8.372,
+        "head_radius": 1.011
+      },
+      "offset_ms": 53.0,
+      "distance_px": 9.24
+    },
+    {
+      "map": "49ab3571f4cb50efaa78a725",
+      "phase": "training",
+      "object": 40,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.79,
+        "lead_ms": 17.501,
+        "head_radius": 0.978
+      },
+      "offset_ms": 47.0,
+      "distance_px": 35.53
+    },
+    {
+      "map": "49ab3571f4cb50efaa78a725",
+      "phase": "training",
+      "object": 45,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 1.988,
+        "click_ms": 37.934,
+        "aim_radius": 0.965
+      },
+      "offset_ms": 55.0,
+      "distance_px": 12.58
+    },
+    {
+      "map": "85dd6c89b7382da7c282cd52",
+      "phase": "frozen validation",
+      "object": 41,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.663,
+        "lead_ms": 16.232,
+        "head_radius": 1.17
+      },
+      "offset_ms": 12.0,
+      "distance_px": 35.88
+    },
+    {
+      "map": "85dd6c89b7382da7c282cd52",
+      "phase": "frozen validation",
+      "object": 55,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.663,
+        "lead_ms": 12.526,
+        "head_radius": 0.974
+      },
+      "offset_ms": 27.0,
+      "distance_px": 18.41
+    },
+    {
+      "map": "85dd6c89b7382da7c282cd52",
+      "phase": "frozen validation",
+      "object": 62,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.779,
+        "click_ms": 58.171,
+        "aim_radius": 0.955
+      },
+      "offset_ms": -8.0,
+      "distance_px": 2.02
+    },
+    {
+      "map": "85dd6c89b7382da7c282cd52",
+      "phase": "frozen validation",
+      "object": 67,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.663,
+        "lead_ms": 16.232,
+        "head_radius": 1.17
+      },
+      "offset_ms": 31.0,
+      "distance_px": 4.24
+    },
+    {
+      "map": "85dd6c89b7382da7c282cd52",
+      "phase": "frozen validation",
+      "object": 73,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.779,
+        "click_ms": 58.171,
+        "aim_radius": 0.955
+      },
+      "offset_ms": -12.0,
+      "distance_px": 9.29
+    },
+    {
+      "map": "85dd6c89b7382da7c282cd52",
+      "phase": "frozen validation",
+      "object": 108,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.779,
+        "click_ms": 58.171,
+        "aim_radius": 0.955
+      },
+      "offset_ms": 21.0,
+      "distance_px": 9.52
+    },
+    {
+      "map": "85dd6c89b7382da7c282cd52",
+      "phase": "frozen validation",
+      "object": 146,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.663,
+        "lead_ms": 16.232,
+        "head_radius": 1.17
+      }
+    },
+    {
+      "map": "85dd6c89b7382da7c282cd52",
+      "phase": "frozen validation",
+      "object": 179,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.663,
+        "lead_ms": 16.232,
+        "head_radius": 1.17
+      },
+      "offset_ms": 32.0,
+      "distance_px": 51.77
+    },
+    {
+      "map": "85dd6c89b7382da7c282cd52",
+      "phase": "frozen validation",
+      "object": 194,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.779,
+        "click_ms": 58.171,
+        "aim_radius": 0.955
+      },
+      "offset_ms": -2.0,
+      "distance_px": 9.07
+    },
+    {
+      "map": "85dd6c89b7382da7c282cd52",
+      "phase": "frozen validation",
+      "object": 265,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.779,
+        "click_ms": 58.171,
+        "aim_radius": 0.955
+      },
+      "offset_ms": -2.0,
+      "distance_px": 9.57
+    },
+    {
+      "map": "85dd6c89b7382da7c282cd52",
+      "phase": "frozen validation",
+      "object": 280,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.663,
+        "lead_ms": 16.232,
+        "head_radius": 1.17
+      },
+      "offset_ms": 23.0,
+      "distance_px": 33.38
+    },
+    {
+      "map": "85dd6c89b7382da7c282cd52",
+      "phase": "frozen validation",
+      "object": 293,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.663,
+        "lead_ms": 16.232,
+        "head_radius": 1.17
+      },
+      "offset_ms": 37.0,
+      "distance_px": 39.82
+    },
+    {
+      "map": "85dd6c89b7382da7c282cd52",
+      "phase": "frozen validation",
+      "object": 294,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.663,
+        "lead_ms": 12.526,
+        "head_radius": 0.974
+      },
+      "offset_ms": 23.0,
+      "distance_px": 42.28
+    },
+    {
+      "map": "85dd6c89b7382da7c282cd52",
+      "phase": "frozen validation",
+      "object": 322,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.663,
+        "lead_ms": 12.526,
+        "head_radius": 0.974
+      },
+      "offset_ms": 76.0,
+      "distance_px": 24.53
+    },
+    {
+      "map": "85dd6c89b7382da7c282cd52",
+      "phase": "frozen validation",
+      "object": 323,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.663,
+        "lead_ms": 12.526,
+        "head_radius": 0.974
+      },
+      "offset_ms": 31.0,
+      "distance_px": 67.03
+    },
+    {
+      "map": "85dd6c89b7382da7c282cd52",
+      "phase": "training",
+      "object": 27,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.698,
+        "lead_ms": 9.417,
+        "head_radius": 1.178
+      },
+      "offset_ms": 63.0,
+      "distance_px": 73.33
+    },
+    {
+      "map": "85dd6c89b7382da7c282cd52",
+      "phase": "training",
+      "object": 30,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.635,
+        "lead_ms": 14.672,
+        "head_radius": 1.162
+      },
+      "offset_ms": 12.0,
+      "distance_px": 76.97
+    },
+    {
+      "map": "85dd6c89b7382da7c282cd52",
+      "phase": "training",
+      "object": 31,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.584,
+        "lead_ms": 9.828,
+        "head_radius": 0.995
+      }
+    },
+    {
+      "map": "85dd6c89b7382da7c282cd52",
+      "phase": "training",
+      "object": 32,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.79,
+        "lead_ms": 23.618,
+        "head_radius": 0.957
+      },
+      "offset_ms": 19.0,
+      "distance_px": 58.09
+    },
+    {
+      "map": "85dd6c89b7382da7c282cd52",
+      "phase": "training",
+      "object": 38,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.676,
+        "click_ms": 60.494,
+        "aim_radius": 0.944
+      },
+      "offset_ms": 8.0,
+      "distance_px": 30.57
+    },
+    {
+      "map": "85dd6c89b7382da7c282cd52",
+      "phase": "training",
+      "object": 40,
+      "kind": "circle",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 2.318,
+        "click_ms": 57.973,
+        "aim_radius": 1.027
+      },
+      "offset_ms": 10.0,
+      "distance_px": 5.66
+    },
+    {
+      "map": "85dd6c89b7382da7c282cd52",
+      "phase": "training",
+      "object": 41,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.584,
+        "lead_ms": 31.876,
+        "head_radius": 1.23
+      },
+      "offset_ms": 23.0,
+      "distance_px": 79.96
+    },
+    {
+      "map": "85dd6c89b7382da7c282cd52",
+      "phase": "training",
+      "object": 42,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.823,
+        "lead_ms": 18.221,
+        "head_radius": 0.893
+      },
+      "offset_ms": 26.0,
+      "distance_px": 44.47
+    },
+    {
+      "map": "85dd6c89b7382da7c282cd52",
+      "phase": "training",
+      "object": 43,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.776,
+        "lead_ms": 13.461,
+        "head_radius": 0.88
+      },
+      "offset_ms": 20.0,
+      "distance_px": 38.86
+    },
+    {
+      "map": "85dd6c89b7382da7c282cd52",
+      "phase": "training",
+      "object": 44,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.954,
+        "lead_ms": 9.6,
+        "head_radius": 1.082
+      },
+      "offset_ms": 9.0,
+      "distance_px": 36.42
+    },
+    {
+      "map": "85dd6c89b7382da7c282cd52",
+      "phase": "training",
+      "object": 50,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.758,
+        "click_ms": 58.946,
+        "aim_radius": 0.951
+      },
+      "offset_ms": 21.0,
+      "distance_px": 6.45
+    },
+    {
+      "map": "85dd6c89b7382da7c282cd52",
+      "phase": "training",
+      "object": 55,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.805,
+        "lead_ms": 8.354,
+        "head_radius": 0.853
+      },
+      "offset_ms": 27.0,
+      "distance_px": 41.31
+    },
+    {
+      "map": "85dd6c89b7382da7c282cd52",
+      "phase": "training",
+      "object": 56,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.692,
+        "lead_ms": 1.425,
+        "head_radius": 0.844
+      },
+      "offset_ms": 36.0,
+      "distance_px": 25.24
+    },
+    {
+      "map": "85dd6c89b7382da7c282cd52",
+      "phase": "training",
+      "object": 57,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 1.668,
+        "click_ms": 69.719,
+        "aim_radius": 0.961
+      },
+      "offset_ms": 39.0,
+      "distance_px": 3.99
+    },
+    {
+      "map": "85dd6c89b7382da7c282cd52",
+      "phase": "training",
+      "object": 58,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.787,
+        "lead_ms": 1.425,
+        "head_radius": 1.053
+      },
+      "offset_ms": 34.0,
+      "distance_px": 41.94
+    },
+    {
+      "map": "85dd6c89b7382da7c282cd52",
+      "phase": "training",
+      "object": 26,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 1.761,
+        "click_ms": 61.153,
+        "aim_radius": 0.903
+      },
+      "offset_ms": 87.0,
+      "distance_px": 6.12
+    },
+    {
+      "map": "85dd6c89b7382da7c282cd52",
+      "phase": "training",
+      "object": 30,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.584,
+        "lead_ms": 1.648,
+        "head_radius": 1.098
+      }
+    },
+    {
+      "map": "85dd6c89b7382da7c282cd52",
+      "phase": "training",
+      "object": 31,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.746,
+        "lead_ms": 12.716,
+        "head_radius": 0.814
+      }
+    },
+    {
+      "map": "85dd6c89b7382da7c282cd52",
+      "phase": "training",
+      "object": 27,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.954,
+        "lead_ms": 6.292,
+        "head_radius": 1.044
+      },
+      "offset_ms": 94.0,
+      "distance_px": 57.45
+    },
+    {
+      "map": "85dd6c89b7382da7c282cd52",
+      "phase": "training",
+      "object": 30,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.979,
+        "lead_ms": 5.147,
+        "head_radius": 1.043
+      },
+      "offset_ms": 33.0,
+      "distance_px": 34.06
+    },
+    {
+      "map": "85dd6c89b7382da7c282cd52",
+      "phase": "training",
+      "object": 31,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.885,
+        "lead_ms": 2.341,
+        "head_radius": 0.926
+      },
+      "offset_ms": 27.0,
+      "distance_px": 33.93
+    },
+    {
+      "map": "85dd6c89b7382da7c282cd52",
+      "phase": "training",
+      "object": 32,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.824,
+        "lead_ms": 1.425,
+        "head_radius": 0.914
+      },
+      "offset_ms": 34.0,
+      "distance_px": 35.92
+    },
+    {
+      "map": "85dd6c89b7382da7c282cd52",
+      "phase": "training",
+      "object": 41,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.723,
+        "lead_ms": 9.268,
+        "head_radius": 1.168
+      },
+      "offset_ms": 52.0,
+      "distance_px": 41.98
+    },
+    {
+      "map": "85dd6c89b7382da7c282cd52",
+      "phase": "training",
+      "object": 42,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.584,
+        "lead_ms": 1.567,
+        "head_radius": 0.907
+      }
+    },
+    {
+      "map": "85dd6c89b7382da7c282cd52",
+      "phase": "frozen validation",
+      "object": 26,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 1.58,
+        "click_ms": 66.271,
+        "aim_radius": 0.96
+      },
+      "offset_ms": 14.0,
+      "distance_px": 66.44
+    },
+    {
+      "map": "85dd6c89b7382da7c282cd52",
+      "phase": "frozen validation",
+      "object": 31,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.867,
+        "lead_ms": 6.024,
+        "head_radius": 0.989
+      },
+      "offset_ms": 36.0,
+      "distance_px": 38.73
+    },
+    {
+      "map": "85dd6c89b7382da7c282cd52",
+      "phase": "frozen validation",
+      "object": 32,
+      "kind": "slider",
+      "context": "relaxed",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.867,
+        "lead_ms": 6.024,
+        "head_radius": 0.989
+      },
+      "offset_ms": 38.0,
+      "distance_px": 47.21
+    },
+    {
+      "map": "85dd6c89b7382da7c282cd52",
+      "phase": "frozen validation",
+      "object": 33,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.88,
+        "lead_ms": 10.273,
+        "head_radius": 1.184
+      },
+      "offset_ms": 13.0,
+      "distance_px": 38.33
+    },
+    {
+      "map": "85dd6c89b7382da7c282cd52",
+      "phase": "frozen validation",
+      "object": 38,
+      "kind": "circle",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 1.58,
+        "click_ms": 66.271,
+        "aim_radius": 0.96
+      },
+      "offset_ms": 31.0,
+      "distance_px": 32.32
+    },
+    {
+      "map": "85dd6c89b7382da7c282cd52",
+      "phase": "frozen validation",
+      "object": 41,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.88,
+        "lead_ms": 10.273,
+        "head_radius": 1.184
+      },
+      "offset_ms": 17.0,
+      "distance_px": 34.62
+    },
+    {
+      "map": "85dd6c89b7382da7c282cd52",
+      "phase": "frozen validation",
+      "object": 51,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "100",
+      "reward": 0.25,
+      "action": {
+        "gain": 0.88,
+        "lead_ms": 10.273,
+        "head_radius": 1.184
+      },
+      "offset_ms": 46.0,
+      "distance_px": 50.5
+    },
+    {
+      "map": "39fd713f4e240abbc98c08dd",
+      "phase": "frozen validation",
+      "object": 5,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.88,
+        "lead_ms": 10.273,
+        "head_radius": 1.184
+      }
+    },
+    {
+      "map": "39fd713f4e240abbc98c08dd",
+      "phase": "training",
+      "object": 8,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "50",
+      "reward": -0.15,
+      "action": {
+        "gain": 0.94,
+        "lead_ms": 4.913,
+        "head_radius": 1.204
+      },
+      "offset_ms": 74.0,
+      "distance_px": 51.9
+    },
+    {
+      "map": "39fd713f4e240abbc98c08dd",
+      "phase": "training",
+      "object": 5,
+      "kind": "slider",
+      "context": "fast",
+      "judgement": "MISS",
+      "reward": -1.0,
+      "action": {
+        "gain": 0.947,
+        "lead_ms": 8.564,
+        "head_radius": 1.133
+      },
+      "offset_ms": 115.0,
+      "distance_px": 79.96
+    }
+  ],
+  "types": {
+    "circle": {
+      "300": 371,
+      "100": 367,
+      "50": 51,
+      "MISS": 372,
+      "early": 116,
+      "late": 3291,
+      "on_time": 1933,
+      "offset_sum": 144055.9999999795,
+      "timed": 5340
+    },
+    "slider": {
+      "300": 284,
+      "100": 1202,
+      "50": 358,
+      "MISS": 176,
+      "early": 0,
+      "late": 6018,
+      "on_time": 581,
+      "offset_sum": 330875.0000000531,
+      "timed": 6599
+    },
+    "spinner": {
+      "300": 41,
+      "100": 17,
+      "50": 5,
+      "MISS": 3,
+      "early": 0,
+      "late": 49,
+      "on_time": 17,
+      "offset_sum": 2500.0,
+      "timed": 66
+    }
+  }
+}

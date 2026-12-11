@@ -1,0 +1,2848 @@
+{
+  "c014893d027cfe7330926711b5943ed3": {
+    "attempts": 6,
+    "history": [
+      {
+        "accuracy": 0.4258474576271186,
+        "reward": 0.4258474576271186,
+        "hits": 174,
+        "misses": 62,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.28248587570621464,
+        "reward": 0.28248587570621464,
+        "hits": 167,
+        "misses": 69,
+        "failed": false,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.3347457627118644,
+        "reward": 0.3347457627118644,
+        "hits": 165,
+        "misses": 71,
+        "failed": false,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.2966101694915254,
+        "reward": 0.2966101694915254,
+        "hits": 156,
+        "misses": 80,
+        "failed": false,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.25,
+        "reward": -0.06305084745762712,
+        "hits": 4,
+        "misses": 12,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9096045197740112,
+        "reward": 0.9096045197740112,
+        "hits": 230,
+        "misses": 6,
+        "failed": false,
+        "evaluate": true
+      }
+    ]
+  },
+  "8885678f72a4cabeac749906d6e11d15": {
+    "attempts": 7,
+    "history": [
+      {
+        "accuracy": 0.0641025641025641,
+        "reward": -0.07763928234183191,
+        "hits": 3,
+        "misses": 10,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.22333333333333333,
+        "reward": -0.04836638338054769,
+        "hits": 31,
+        "misses": 19,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.1746031746031746,
+        "reward": -0.06961284230406044,
+        "hits": 8,
+        "misses": 13,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.2054263565891473,
+        "reward": -0.029952785646836635,
+        "hits": 60,
+        "misses": 26,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.259963768115942,
+        "reward": 0.055505193578847964,
+        "hits": 128,
+        "misses": 56,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.13333333333333333,
+        "reward": -0.0743342776203966,
+        "hits": 4,
+        "misses": 11,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.0,
+        "reward": -0.08,
+        "hits": 0,
+        "misses": 10,
+        "failed": true,
+        "evaluate": true
+      }
+    ]
+  },
+  "67c59a6e522f8d1a50adf0d7f87bdde4": {
+    "attempts": 54,
+    "history": [
+      {
+        "accuracy": 0.08333333333333333,
+        "reward": -0.07954337899543379,
+        "hits": 1,
+        "misses": 3,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.08333333333333333,
+        "reward": -0.07817351598173516,
+        "hits": 7,
+        "misses": 9,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.0784313725490196,
+        "reward": -0.07817351598173516,
+        "hits": 6,
+        "misses": 11,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.07777777777777777,
+        "reward": -0.07840182648401826,
+        "hits": 5,
+        "misses": 10,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.047619047619047616,
+        "reward": -0.07908675799086758,
+        "hits": 3,
+        "misses": 11,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.05952380952380952,
+        "reward": -0.07885844748858448,
+        "hits": 4,
+        "misses": 10,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.020833333333333332,
+        "reward": -0.0797716894977169,
+        "hits": 1,
+        "misses": 7,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.05555555555555555,
+        "reward": -0.07931506849315069,
+        "hits": 2,
+        "misses": 7,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.041666666666666664,
+        "reward": -0.07931506849315069,
+        "hits": 2,
+        "misses": 10,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.07291666666666666,
+        "reward": -0.07840182648401826,
+        "hits": 5,
+        "misses": 11,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.02564102564102564,
+        "reward": -0.07954337899543379,
+        "hits": 2,
+        "misses": 11,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.08333333333333333,
+        "reward": -0.07817351598173516,
+        "hits": 6,
+        "misses": 10,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.02564102564102564,
+        "reward": -0.07954337899543379,
+        "hits": 2,
+        "misses": 11,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.041666666666666664,
+        "reward": -0.07931506849315069,
+        "hits": 2,
+        "misses": 10,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.28273809523809523,
+        "reward": -0.058310502283105026,
+        "hits": 38,
+        "misses": 18,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.0,
+        "reward": -0.08,
+        "hits": 0,
+        "misses": 4,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.22727272727272727,
+        "reward": -0.028630136986301374,
+        "hits": 126,
+        "misses": 39,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.23844282238442827,
+        "reward": -0.03525114155251141,
+        "hits": 102,
+        "misses": 35,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.18518518518518517,
+        "reward": -0.06401826484018265,
+        "hits": 44,
+        "misses": 19,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.18148148148148147,
+        "reward": -0.06881278538812785,
+        "hits": 31,
+        "misses": 14,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.22690763052208834,
+        "reward": -0.05420091324200914,
+        "hits": 60,
+        "misses": 23,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.1783625730994152,
+        "reward": -0.0660730593607306,
+        "hits": 39,
+        "misses": 18,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.2289156626506024,
+        "reward": -0.053972602739726025,
+        "hits": 59,
+        "misses": 24,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.20915032679738566,
+        "reward": -0.06538812785388128,
+        "hits": 36,
+        "misses": 15,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.1754385964912281,
+        "reward": -0.0708675799086758,
+        "hits": 25,
+        "misses": 13,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.15833333333333335,
+        "reward": -0.07132420091324201,
+        "hits": 26,
+        "misses": 14,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.175,
+        "reward": -0.07041095890410959,
+        "hits": 26,
+        "misses": 14,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.1717171717171717,
+        "reward": -0.07223744292237443,
+        "hits": 20,
+        "misses": 13,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.20614035087719298,
+        "reward": -0.06926940639269406,
+        "hits": 24,
+        "misses": 14,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.1717171717171717,
+        "reward": -0.07223744292237443,
+        "hits": 19,
+        "misses": 14,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.18803418803418806,
+        "reward": -0.06995433789954338,
+        "hits": 25,
+        "misses": 14,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.1722222222222222,
+        "reward": -0.07292237442922375,
+        "hits": 18,
+        "misses": 12,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.2189542483660131,
+        "reward": -0.06470319634703196,
+        "hits": 34,
+        "misses": 17,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.23245614035087722,
+        "reward": -0.06789954337899544,
+        "hits": 25,
+        "misses": 13,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.17567567567567569,
+        "reward": -0.0710958904109589,
+        "hits": 23,
+        "misses": 14,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.18253968253968256,
+        "reward": -0.07474885844748859,
+        "hits": 12,
+        "misses": 9,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.2012578616352201,
+        "reward": -0.06538812785388128,
+        "hits": 38,
+        "misses": 15,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.1768707482993197,
+        "reward": -0.06812785388127854,
+        "hits": 33,
+        "misses": 16,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.22121212121212122,
+        "reward": -0.06333333333333332,
+        "hits": 38,
+        "misses": 17,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.17054263565891473,
+        "reward": -0.06995433789954338,
+        "hits": 28,
+        "misses": 15,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.18333333333333332,
+        "reward": -0.06995433789954338,
+        "hits": 26,
+        "misses": 14,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.16666666666666666,
+        "reward": -0.0710958904109589,
+        "hits": 25,
+        "misses": 14,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.18421052631578946,
+        "reward": -0.07041095890410959,
+        "hits": 24,
+        "misses": 14,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.16666666666666666,
+        "reward": -0.06881278538812785,
+        "hits": 33,
+        "misses": 16,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.16666666666666669,
+        "reward": -0.06995433789954338,
+        "hits": 29,
+        "misses": 15,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.17117117117117117,
+        "reward": -0.07132420091324201,
+        "hits": 23,
+        "misses": 14,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.20606060606060608,
+        "reward": -0.06447488584474886,
+        "hits": 38,
+        "misses": 17,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.17094017094017094,
+        "reward": -0.0708675799086758,
+        "hits": 25,
+        "misses": 14,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.1794871794871795,
+        "reward": -0.07041095890410959,
+        "hits": 25,
+        "misses": 14,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.0,
+        "reward": -0.08,
+        "hits": 0,
+        "misses": 4,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.43652968036529677,
+        "reward": 0.43652968036529677,
+        "hits": 640,
+        "misses": 90,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.0,
+        "reward": -0.08,
+        "hits": 0,
+        "misses": 4,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.0,
+        "reward": -0.08,
+        "hits": 0,
+        "misses": 4,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9963470319634704,
+        "reward": 0.9963470319634704,
+        "hits": 730,
+        "misses": 0,
+        "failed": false,
+        "evaluate": true
+      }
+    ]
+  },
+  "ca272a1733c845559aaadff7e79110a0": {
+    "attempts": 15,
+    "history": [
+      {
+        "accuracy": 0.0,
+        "reward": -0.08,
+        "hits": 0,
+        "misses": 6,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.23015873015873017,
+        "reward": -0.07509306260575296,
+        "hits": 12,
+        "misses": 9,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.10833333333333335,
+        "reward": -0.07780033840947546,
+        "hits": 8,
+        "misses": 12,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.10869565217391304,
+        "reward": -0.07746192893401016,
+        "hits": 10,
+        "misses": 13,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.21428571428571433,
+        "reward": -0.07543147208121828,
+        "hits": 12,
+        "misses": 9,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.2028985507246377,
+        "reward": -0.07526226734348562,
+        "hits": 13,
+        "misses": 10,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.10416666666666666,
+        "reward": -0.07830795262267344,
+        "hits": 6,
+        "misses": 10,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.22685185185185183,
+        "reward": -0.07170896785109983,
+        "hits": 25,
+        "misses": 11,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.08333333333333333,
+        "reward": -0.0784771573604061,
+        "hits": 7,
+        "misses": 11,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.0980392156862745,
+        "reward": -0.07830795262267344,
+        "hits": 6,
+        "misses": 11,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.05128205128205128,
+        "reward": -0.07932318104906938,
+        "hits": 4,
+        "misses": 9,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.0,
+        "reward": -0.08,
+        "hits": 0,
+        "misses": 6,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.19892473118279572,
+        "reward": -0.0737394247038917,
+        "hits": 22,
+        "misses": 9,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.0,
+        "reward": -0.08,
+        "hits": 0,
+        "misses": 6,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9460236886632825,
+        "reward": 0.9460236886632825,
+        "hits": 951,
+        "misses": 34,
+        "failed": false,
+        "evaluate": true
+      }
+    ]
+  },
+  "7ed574bc6591aca098dd0926f2b390b6": {
+    "attempts": 8,
+    "history": [
+      {
+        "accuracy": 0.49333333333333335,
+        "reward": -0.05538256819693946,
+        "hits": 13,
+        "misses": 12,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.536,
+        "reward": 0.05373253493013973,
+        "hits": 103,
+        "misses": 22,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.5514541387024608,
+        "reward": 0.08400532268795742,
+        "hits": 116,
+        "misses": 33,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.5609756097560976,
+        "reward": 0.057724550898203594,
+        "hits": 101,
+        "misses": 22,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.5888888888888889,
+        "reward": 0.07868263473053892,
+        "hits": 105,
+        "misses": 30,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.3566666666666667,
+        "reward": -0.008809048569527606,
+        "hits": 79,
+        "misses": 21,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.2818930041152264,
+        "reward": -0.03442448436460412,
+        "hits": 62,
+        "misses": 19,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.32352941176470595,
+        "reward": -0.0360878243512974,
+        "hits": 52,
+        "misses": 16,
+        "failed": true,
+        "evaluate": false
+      }
+    ]
+  },
+  "e37699aea792215e7af6e5d9c087fb24": {
+    "attempts": 32,
+    "history": [
+      {
+        "accuracy": 0.21904761904761905,
+        "reward": -0.06749320282762371,
+        "hits": 21,
+        "misses": 14,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.0,
+        "reward": -0.08,
+        "hits": 0,
+        "misses": 8,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.10869565217391304,
+        "reward": -0.07592169657422512,
+        "hits": 10,
+        "misses": 13,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.1590909090909091,
+        "reward": -0.07429037520391517,
+        "hits": 9,
+        "misses": 13,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.10784313725490195,
+        "reward": -0.07700924415443176,
+        "hits": 7,
+        "misses": 10,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.17222222222222222,
+        "reward": -0.07157150625339859,
+        "hits": 17,
+        "misses": 13,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.1936936936936937,
+        "reward": -0.06830886351277868,
+        "hits": 23,
+        "misses": 14,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.25000000000000006,
+        "reward": -0.06450244698205547,
+        "hits": 23,
+        "misses": 15,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.2685185185185185,
+        "reward": -0.06423056008700381,
+        "hits": 22,
+        "misses": 14,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.2898550724637681,
+        "reward": -0.06912452419793366,
+        "hits": 12,
+        "misses": 11,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.32222222222222224,
+        "reward": -0.009037520391517131,
+        "hits": 101,
+        "misses": 34,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.27044025157232704,
+        "reward": -0.05661772702555737,
+        "hits": 36,
+        "misses": 17,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.20555555555555557,
+        "reward": -0.06994018488308863,
+        "hits": 17,
+        "misses": 13,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.15555555555555556,
+        "reward": -0.07619358346927678,
+        "hits": 6,
+        "misses": 9,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.26842105263157895,
+        "reward": -0.03840130505709625,
+        "hits": 72,
+        "misses": 23,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.19718309859154928,
+        "reward": -0.05716150081566068,
+        "hits": 52,
+        "misses": 19,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.23129251700680273,
+        "reward": -0.06151169113648722,
+        "hits": 33,
+        "misses": 16,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.2166666666666667,
+        "reward": -0.06586188145731375,
+        "hits": 25,
+        "misses": 15,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.17708333333333334,
+        "reward": -0.07075584556824362,
+        "hits": 20,
+        "misses": 12,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.23181818181818178,
+        "reward": -0.038401305057096255,
+        "hits": 84,
+        "misses": 26,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.20921985815602834,
+        "reward": -0.06395867319195216,
+        "hits": 33,
+        "misses": 14,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.1724137931034483,
+        "reward": -0.07184339314845024,
+        "hits": 17,
+        "misses": 12,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.24882629107981222,
+        "reward": -0.0511799891245242,
+        "hits": 51,
+        "misses": 20,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.2989949748743719,
+        "reward": 0.017063621533442097,
+        "hits": 160,
+        "misses": 39,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.26732673267326734,
+        "reward": -0.03595432300163132,
+        "hits": 75,
+        "misses": 26,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.2651515151515152,
+        "reward": -0.060967917346383904,
+        "hits": 30,
+        "misses": 14,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.227891156462585,
+        "reward": -0.06178357803153888,
+        "hits": 33,
+        "misses": 16,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.24875621890547264,
+        "reward": -0.052811310494834146,
+        "hits": 48,
+        "misses": 19,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.21794871794871795,
+        "reward": -0.06613376835236542,
+        "hits": 25,
+        "misses": 14,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.3116883116883116,
+        "reward": -0.04084828711256118,
+        "hits": 54,
+        "misses": 23,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.31408934707903774,
+        "reward": 0.16850462207721584,
+        "hits": 399,
+        "misses": 86,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.34448069603045134,
+        "reward": 0.34448069603045134,
+        "hits": 525,
+        "misses": 88,
+        "failed": false,
+        "evaluate": true
+      }
+    ]
+  },
+  "aca66a2711d056e350facce84656222e": {
+    "attempts": 2,
+    "history": [
+      {
+        "accuracy": 0.3157894736842105,
+        "reward": -0.04610169491525424,
+        "hits": 8,
+        "misses": 11,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.6666666666666666,
+        "reward": 0.6666666666666666,
+        "hits": 175,
+        "misses": 2,
+        "failed": false,
+        "evaluate": true
+      }
+    ]
+  },
+  "84acc7a7bbba2edda8aab29f09679bcf": {
+    "attempts": 1,
+    "history": [
+      {
+        "accuracy": 0.5591168091168092,
+        "reward": 0.5591168091168092,
+        "hits": 221,
+        "misses": 13,
+        "failed": false,
+        "evaluate": true
+      }
+    ]
+  },
+  "0f127fc91072780b5f650c74a86c9096": {
+    "attempts": 8,
+    "history": [
+      {
+        "accuracy": 0.13636363636363635,
+        "reward": -0.07597855227882037,
+        "hits": 3,
+        "misses": 8,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.3547008547008547,
+        "reward": 0.0683467381590706,
+        "hits": 132,
+        "misses": 24,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.3527131782945736,
+        "reward": 0.08264521894548703,
+        "hits": 144,
+        "misses": 28,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.38223552894211577,
+        "reward": 0.09113494191242182,
+        "hits": 143,
+        "misses": 24,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.3929961089494164,
+        "reward": 0.1907774798927614,
+        "hits": 233,
+        "misses": 24,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.3436213991769547,
+        "reward": 0.06924039320822163,
+        "hits": 140,
+        "misses": 22,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.4216269841269841,
+        "reward": 0.29980339588918675,
+        "hits": 307,
+        "misses": 29,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.4313725490196078,
+        "reward": -0.0603395889186774,
+        "hits": 8,
+        "misses": 9,
+        "failed": true,
+        "evaluate": true
+      }
+    ]
+  },
+  "3cda1016213558d3d69eb29e55adf7d3": {
+    "attempts": 73,
+    "history": [
+      {
+        "accuracy": 0.5501618122977346,
+        "reward": 0.031111111111111103,
+        "hits": 87,
+        "misses": 16,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.5412698412698413,
+        "reward": 0.03143790849673203,
+        "hits": 91,
+        "misses": 14,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.5055555555555556,
+        "reward": -0.020522875816993462,
+        "hits": 49,
+        "misses": 11,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.4516908212560386,
+        "reward": -0.018888888888888893,
+        "hits": 57,
+        "misses": 12,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.4475308641975308,
+        "reward": -0.032614379084967324,
+        "hits": 44,
+        "misses": 10,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.41954022988505746,
+        "reward": -0.056143790849673206,
+        "hits": 21,
+        "misses": 8,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.5328638497652582,
+        "reward": -0.005816993464052289,
+        "hits": 58,
+        "misses": 13,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.5408805031446541,
+        "reward": -0.023790849673202615,
+        "hits": 42,
+        "misses": 11,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.0,
+        "reward": -0.08,
+        "hits": 0,
+        "misses": 7,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.8388888888888889,
+        "reward": 0.8388888888888889,
+        "hits": 476,
+        "misses": 34,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.23333333333333334,
+        "reward": -0.0754248366013072,
+        "hits": 3,
+        "misses": 7,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.6827956989247312,
+        "reward": -0.03849673202614379,
+        "hits": 22,
+        "misses": 9,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.7096774193548387,
+        "reward": -0.03686274509803922,
+        "hits": 22,
+        "misses": 9,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.7096774193548387,
+        "reward": -0.03686274509803922,
+        "hits": 22,
+        "misses": 9,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.996078431372549,
+        "reward": 0.996078431372549,
+        "hits": 508,
+        "misses": 2,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.041666666666666664,
+        "reward": -0.07934640522875817,
+        "hits": 2,
+        "misses": 6,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9954248366013072,
+        "reward": 0.9954248366013072,
+        "hits": 509,
+        "misses": 1,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.7096774193548387,
+        "reward": -0.03686274509803922,
+        "hits": 22,
+        "misses": 9,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.125,
+        "reward": -0.0780392156862745,
+        "hits": 1,
+        "misses": 7,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9709150326797386,
+        "reward": 0.9709150326797386,
+        "hits": 502,
+        "misses": 8,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.375,
+        "reward": -0.07411764705882354,
+        "hits": 3,
+        "misses": 5,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.0,
+        "reward": -0.08,
+        "hits": 0,
+        "misses": 5,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.375,
+        "reward": -0.07411764705882354,
+        "hits": 3,
+        "misses": 5,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.0,
+        "reward": -0.08,
+        "hits": 0,
+        "misses": 5,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.0,
+        "reward": -0.08,
+        "hits": 0,
+        "misses": 5,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.0,
+        "reward": -0.08,
+        "hits": 0,
+        "misses": 5,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.0,
+        "reward": -0.08,
+        "hits": 0,
+        "misses": 5,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9591503267973857,
+        "reward": 0.9591503267973857,
+        "hits": 502,
+        "misses": 8,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.0,
+        "reward": -0.08,
+        "hits": 0,
+        "misses": 5,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9003267973856209,
+        "reward": 0.9003267973856209,
+        "hits": 502,
+        "misses": 8,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.2916666666666667,
+        "reward": -0.0754248366013072,
+        "hits": 3,
+        "misses": 5,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.375,
+        "reward": -0.07411764705882354,
+        "hits": 3,
+        "misses": 5,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.2916666666666667,
+        "reward": -0.0754248366013072,
+        "hits": 3,
+        "misses": 5,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.7096774193548387,
+        "reward": -0.03686274509803922,
+        "hits": 22,
+        "misses": 9,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.996078431372549,
+        "reward": 0.996078431372549,
+        "hits": 510,
+        "misses": 0,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9797385620915033,
+        "reward": 0.9797385620915033,
+        "hits": 507,
+        "misses": 3,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9911764705882353,
+        "reward": 0.9911764705882353,
+        "hits": 509,
+        "misses": 1,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9888888888888888,
+        "reward": 0.9888888888888888,
+        "hits": 507,
+        "misses": 3,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9836601307189543,
+        "reward": 0.9836601307189543,
+        "hits": 507,
+        "misses": 3,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9944444444444445,
+        "reward": 0.9944444444444445,
+        "hits": 510,
+        "misses": 0,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9816993464052288,
+        "reward": 0.9816993464052288,
+        "hits": 508,
+        "misses": 2,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9852941176470589,
+        "reward": 0.9852941176470589,
+        "hits": 508,
+        "misses": 2,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9915032679738562,
+        "reward": 0.9915032679738562,
+        "hits": 507,
+        "misses": 3,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9915032679738562,
+        "reward": 0.9915032679738562,
+        "hits": 509,
+        "misses": 1,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.125,
+        "reward": -0.0780392156862745,
+        "hits": 3,
+        "misses": 5,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.7850877192982455,
+        "reward": 0.3294771241830065,
+        "hits": 259,
+        "misses": 7,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.7556719022687609,
+        "reward": 0.2030065359477124,
+        "hits": 181,
+        "misses": 10,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.7051282051282051,
+        "reward": -0.0081045751633987,
+        "hits": 46,
+        "misses": 6,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.2708333333333333,
+        "reward": -0.07575163398692811,
+        "hits": 3,
+        "misses": 5,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.375,
+        "reward": -0.07411764705882354,
+        "hits": 3,
+        "misses": 5,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9784313725490196,
+        "reward": 0.9784313725490196,
+        "hits": 509,
+        "misses": 1,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.375,
+        "reward": -0.07411764705882354,
+        "hits": 3,
+        "misses": 5,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9954248366013072,
+        "reward": 0.9954248366013072,
+        "hits": 509,
+        "misses": 1,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9980392156862745,
+        "reward": 0.9980392156862745,
+        "hits": 509,
+        "misses": 1,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.8896713615023474,
+        "reward": 0.043856209150326786,
+        "hits": 64,
+        "misses": 7,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.0,
+        "reward": -0.08,
+        "hits": 0,
+        "misses": 7,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9699346405228758,
+        "reward": 0.9699346405228758,
+        "hits": 504,
+        "misses": 6,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.020833333333333332,
+        "reward": -0.07967320261437909,
+        "hits": 1,
+        "misses": 7,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9627450980392157,
+        "reward": 0.9627450980392157,
+        "hits": 501,
+        "misses": 9,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.041666666666666664,
+        "reward": -0.07934640522875817,
+        "hits": 2,
+        "misses": 6,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9816993464052287,
+        "reward": 0.9816993464052287,
+        "hits": 503,
+        "misses": 7,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.7096774193548387,
+        "reward": -0.03686274509803922,
+        "hits": 22,
+        "misses": 9,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9666666666666667,
+        "reward": 0.9666666666666667,
+        "hits": 501,
+        "misses": 9,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9895424836601308,
+        "reward": 0.9895424836601308,
+        "hits": 508,
+        "misses": 2,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.375,
+        "reward": -0.07411764705882354,
+        "hits": 3,
+        "misses": 5,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9601307189542484,
+        "reward": 0.9601307189542484,
+        "hits": 493,
+        "misses": 17,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9607843137254902,
+        "reward": 0.9607843137254902,
+        "hits": 492,
+        "misses": 18,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9705882352941176,
+        "reward": 0.9705882352941176,
+        "hits": 497,
+        "misses": 13,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.375,
+        "reward": -0.07411764705882354,
+        "hits": 3,
+        "misses": 5,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.95359477124183,
+        "reward": 0.95359477124183,
+        "hits": 490,
+        "misses": 20,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9630718954248366,
+        "reward": 0.9630718954248366,
+        "hits": 494,
+        "misses": 16,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9568627450980393,
+        "reward": 0.9568627450980393,
+        "hits": 491,
+        "misses": 19,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9679738562091502,
+        "reward": 0.9679738562091502,
+        "hits": 496,
+        "misses": 14,
+        "failed": false,
+        "evaluate": true
+      }
+    ]
+  },
+  "b1bb034a70e020279a5833148f3bb974": {
+    "attempts": 5,
+    "history": [
+      {
+        "accuracy": 0.24561403508771926,
+        "reward": -0.07391568883094307,
+        "hits": 10,
+        "misses": 9,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.38666666666666666,
+        "reward": -0.054793568013907,
+        "hits": 37,
+        "misses": 13,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.31140350877192985,
+        "reward": -0.06457192524989136,
+        "hits": 27,
+        "misses": 11,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.6216216216216216,
+        "reward": -0.050013037809647984,
+        "hits": 23,
+        "misses": 14,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9973924380704041,
+        "reward": 0.9973924380704041,
+        "hits": 765,
+        "misses": 2,
+        "failed": false,
+        "evaluate": true
+      }
+    ]
+  },
+  "0e992308fc3be38d07887e549d5dd38f": {
+    "attempts": 7,
+    "history": [
+      {
+        "accuracy": 0.08333333333333333,
+        "reward": -0.07950617283950617,
+        "hits": 1,
+        "misses": 3,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.24305555555555555,
+        "reward": -0.07135802469135803,
+        "hits": 19,
+        "misses": 5,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.14285714285714285,
+        "reward": -0.07703703703703704,
+        "hits": 9,
+        "misses": 5,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.21428571428571427,
+        "reward": -0.07333333333333333,
+        "hits": 15,
+        "misses": 6,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.08333333333333333,
+        "reward": -0.07950617283950617,
+        "hits": 1,
+        "misses": 3,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.866172839506173,
+        "reward": 0.866172839506173,
+        "hits": 671,
+        "misses": 4,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9935802469135802,
+        "reward": 0.9935802469135802,
+        "hits": 674,
+        "misses": 1,
+        "failed": false,
+        "evaluate": true
+      }
+    ]
+  },
+  "6fd90e9f43099103875be2fcf2e06fad": {
+    "attempts": 4,
+    "history": [
+      {
+        "accuracy": 0.09090909090909091,
+        "reward": -0.07822380106571936,
+        "hits": 4,
+        "misses": 7,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.2076923076923077,
+        "reward": -0.05602131438721137,
+        "hits": 51,
+        "misses": 14,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.2542372881355932,
+        "reward": -0.053357015985790415,
+        "hits": 43,
+        "misses": 16,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.2857142857142857,
+        "reward": -0.04802841918294849,
+        "hits": 48,
+        "misses": 15,
+        "failed": true,
+        "evaluate": false
+      }
+    ]
+  },
+  "37590b698d15fd13deae87c1348f1a22": {
+    "attempts": 19,
+    "history": [
+      {
+        "accuracy": 0.3589743589743589,
+        "reward": -0.06035087719298246,
+        "hits": 18,
+        "misses": 8,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.24074074074074073,
+        "reward": -0.07543859649122807,
+        "hits": 3,
+        "misses": 6,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.6193415637860082,
+        "reward": 0.3424561403508772,
+        "hits": 279,
+        "misses": 45,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.5052910052910053,
+        "reward": -0.012982456140350873,
+        "hits": 53,
+        "misses": 10,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.5151515151515151,
+        "reward": -0.04421052631578948,
+        "hits": 26,
+        "misses": 7,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.5602836879432623,
+        "reward": -0.024561403508771937,
+        "hits": 40,
+        "misses": 7,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.7272727272727273,
+        "reward": -0.02947368421052632,
+        "hits": 26,
+        "misses": 7,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9617543859649124,
+        "reward": 0.9617543859649124,
+        "hits": 469,
+        "misses": 6,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.6875,
+        "reward": -0.03368421052631579,
+        "hits": 26,
+        "misses": 6,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.7694736842105263,
+        "reward": 0.7694736842105263,
+        "hits": 469,
+        "misses": 6,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.7768421052631579,
+        "reward": 0.7768421052631579,
+        "hits": 471,
+        "misses": 4,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.7680701754385966,
+        "reward": 0.7680701754385966,
+        "hits": 473,
+        "misses": 2,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.7736842105263158,
+        "reward": 0.7736842105263158,
+        "hits": 473,
+        "misses": 2,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.7989473684210526,
+        "reward": 0.7989473684210526,
+        "hits": 471,
+        "misses": 4,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.7498245614035088,
+        "reward": 0.7498245614035088,
+        "hits": 472,
+        "misses": 3,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.7694736842105263,
+        "reward": 0.7694736842105263,
+        "hits": 471,
+        "misses": 4,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.7596491228070175,
+        "reward": 0.7596491228070175,
+        "hits": 472,
+        "misses": 3,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9614035087719298,
+        "reward": 0.9614035087719298,
+        "hits": 468,
+        "misses": 7,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9814035087719298,
+        "reward": 0.9814035087719298,
+        "hits": 473,
+        "misses": 2,
+        "failed": false,
+        "evaluate": true
+      }
+    ]
+  },
+  "142ef9f20ac6ee64e609e014e7da7b5f": {
+    "attempts": 8,
+    "history": [
+      {
+        "accuracy": 0.0,
+        "reward": -0.08,
+        "hits": 0,
+        "misses": 7,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.13636363636363635,
+        "reward": -0.07663677130044844,
+        "hits": 3,
+        "misses": 8,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.07692307692307693,
+        "reward": -0.07775784753363228,
+        "hits": 5,
+        "misses": 8,
+        "failed": true,
+        "evaluate": false
+      },
+      {
+        "accuracy": 0.489310009718173,
+        "reward": 0.29630792227204783,
+        "hits": 301,
+        "misses": 42,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.0,
+        "reward": -0.08,
+        "hits": 0,
+        "misses": 7,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.5,
+        "reward": -0.057578475336322876,
+        "hits": 14,
+        "misses": 6,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9633781763826607,
+        "reward": 0.9633781763826607,
+        "hits": 438,
+        "misses": 8,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9970104633781764,
+        "reward": 0.9970104633781764,
+        "hits": 446,
+        "misses": 0,
+        "failed": false,
+        "evaluate": true
+      }
+    ]
+  },
+  "919038b3af60ff6f9d96275ea7e0fe56": {
+    "attempts": 2,
+    "history": [
+      {
+        "accuracy": 0.23958333333333334,
+        "reward": -0.0714050822122571,
+        "hits": 8,
+        "misses": 8,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.28124999999999994,
+        "reward": -0.05982062780269059,
+        "hits": 21,
+        "misses": 11,
+        "failed": true,
+        "evaluate": true
+      }
+    ]
+  },
+  "3c8c711c2864a4b1ad4498f0c0234ce7": {
+    "attempts": 3,
+    "history": [
+      {
+        "accuracy": 0.30569948186528495,
+        "reward": -0.04141268803139307,
+        "hits": 162,
+        "misses": 31,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.2,
+        "reward": -0.07934597776324395,
+        "hits": 1,
+        "misses": 4,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9326357096141269,
+        "reward": 0.9326357096141269,
+        "hits": 1452,
+        "misses": 77,
+        "failed": false,
+        "evaluate": true
+      }
+    ]
+  },
+  "d3ee0782de1d1ce09c3357a9796ac5a5": {
+    "attempts": 5,
+    "history": [
+      {
+        "accuracy": 0.33760683760683763,
+        "reward": -0.047409240924092405,
+        "hits": 29,
+        "misses": 10,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.33,
+        "reward": -0.03915841584158416,
+        "hits": 38,
+        "misses": 12,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.0,
+        "reward": -0.08,
+        "hits": 0,
+        "misses": 4,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.0,
+        "reward": -0.08,
+        "hits": 0,
+        "misses": 4,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9405940594059405,
+        "reward": 0.9405940594059405,
+        "hits": 386,
+        "misses": 18,
+        "failed": false,
+        "evaluate": true
+      }
+    ]
+  },
+  "e0c3e0d3ed1aee0f641cc4a5944c0663": {
+    "attempts": 7,
+    "history": [
+      {
+        "accuracy": 0.25438596491228066,
+        "reward": -0.06875968992248062,
+        "hits": 11,
+        "misses": 8,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.6992248062015505,
+        "reward": 0.6992248062015505,
+        "hits": 413,
+        "misses": 17,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.6521739130434783,
+        "reward": -0.045116279069767444,
+        "hits": 15,
+        "misses": 8,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.6988372093023256,
+        "reward": 0.6988372093023256,
+        "hits": 406,
+        "misses": 24,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.6521739130434783,
+        "reward": -0.045116279069767444,
+        "hits": 15,
+        "misses": 8,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.6231884057971014,
+        "reward": -0.04666666666666667,
+        "hits": 15,
+        "misses": 8,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.6521739130434783,
+        "reward": -0.045116279069767444,
+        "hits": 15,
+        "misses": 8,
+        "failed": true,
+        "evaluate": true
+      }
+    ]
+  },
+  "3a05a7ff1a19ea0aa89aeb31fc4f691a": {
+    "attempts": 2,
+    "history": [
+      {
+        "accuracy": 0.0,
+        "reward": -0.08,
+        "hits": 0,
+        "misses": 7,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.33333333333333337,
+        "reward": -0.0559377211606511,
+        "hits": 26,
+        "misses": 8,
+        "failed": true,
+        "evaluate": true
+      }
+    ]
+  },
+  "1cb4d4283e4ba0b4196a4c8a369e45dd": {
+    "attempts": 3,
+    "history": [
+      {
+        "accuracy": 0.0,
+        "reward": -0.08,
+        "hits": 0,
+        "misses": 5,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.2654320987654321,
+        "reward": -0.035486542443064185,
+        "hits": 36,
+        "misses": 18,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.2711864406779661,
+        "reward": -0.030310559006211185,
+        "hits": 41,
+        "misses": 18,
+        "failed": true,
+        "evaluate": true
+      }
+    ]
+  },
+  "7bc50b72dbc4f65cfcf0bf16a4be792f": {
+    "attempts": 5,
+    "history": [
+      {
+        "accuracy": 0.35964912280701755,
+        "reward": -0.06369132856006364,
+        "hits": 11,
+        "misses": 8,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.6086956521739131,
+        "reward": -0.04658711217183771,
+        "hits": 14,
+        "misses": 9,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.6575178997613366,
+        "reward": 0.6575178997613366,
+        "hits": 399,
+        "misses": 20,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.4901960784313726,
+        "reward": -0.060111376292760546,
+        "hits": 9,
+        "misses": 8,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.7959427207637232,
+        "reward": 0.7959427207637232,
+        "hits": 407,
+        "misses": 12,
+        "failed": false,
+        "evaluate": true
+      }
+    ]
+  },
+  "d94460826d132a758891d65be822304a": {
+    "attempts": 2,
+    "history": [
+      {
+        "accuracy": 0.6666666666666666,
+        "reward": -0.058070175438596494,
+        "hits": 10,
+        "misses": 5,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.6058823529411764,
+        "reward": 0.03293859649122807,
+        "hits": 73,
+        "misses": 12,
+        "failed": true,
+        "evaluate": true
+      }
+    ]
+  },
+  "d58f063888065fefc21cec31e402076d": {
+    "attempts": 1,
+    "history": [
+      {
+        "accuracy": 0.125,
+        "reward": -0.07730458221024258,
+        "hits": 1,
+        "misses": 7,
+        "failed": true,
+        "evaluate": true
+      }
+    ]
+  },
+  "e1eccc2b8b487acabe13a908b5f8a3ff": {
+    "attempts": 28,
+    "history": [
+      {
+        "accuracy": 0.7441860465116279,
+        "reward": 0.03764705882352941,
+        "hits": 32,
+        "misses": 11,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9509803921568628,
+        "reward": 0.9509803921568628,
+        "hits": 272,
+        "misses": 0,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.0,
+        "reward": -0.08,
+        "hits": 0,
+        "misses": 7,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.0,
+        "reward": -0.08,
+        "hits": 0,
+        "misses": 7,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.0,
+        "reward": -0.08,
+        "hits": 0,
+        "misses": 9,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.4924242424242425,
+        "reward": 0.11914215686274511,
+        "hits": 102,
+        "misses": 8,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.47789115646258506,
+        "reward": 0.0921813725490196,
+        "hits": 90,
+        "misses": 8,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.559190031152648,
+        "reward": 0.35995098039215684,
+        "hits": 202,
+        "misses": 12,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.5482654600301659,
+        "reward": 0.36546568627450976,
+        "hits": 210,
+        "misses": 11,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.5173453996983408,
+        "reward": 0.34034313725490195,
+        "hits": 212,
+        "misses": 9,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.5376984126984127,
+        "reward": 0.41816176470588234,
+        "hits": 242,
+        "misses": 10,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.3333333333333333,
+        "reward": -0.06529411764705882,
+        "hits": 4,
+        "misses": 8,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.7441860465116279,
+        "reward": 0.03764705882352941,
+        "hits": 32,
+        "misses": 11,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9852941176470589,
+        "reward": 0.9852941176470589,
+        "hits": 272,
+        "misses": 0,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.0,
+        "reward": -0.08,
+        "hits": 0,
+        "misses": 7,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.6976744186046512,
+        "reward": 0.03029411764705882,
+        "hits": 32,
+        "misses": 11,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9007352941176471,
+        "reward": 0.9007352941176471,
+        "hits": 271,
+        "misses": 1,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.7303921568627451,
+        "reward": 0.7303921568627451,
+        "hits": 272,
+        "misses": 0,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9056372549019608,
+        "reward": 0.9056372549019608,
+        "hits": 271,
+        "misses": 1,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.4,
+        "reward": -0.06529411764705882,
+        "hits": 4,
+        "misses": 6,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.8302696078431372,
+        "reward": 0.8302696078431372,
+        "hits": 270,
+        "misses": 2,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.8100490196078431,
+        "reward": 0.8100490196078431,
+        "hits": 269,
+        "misses": 3,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9607843137254901,
+        "reward": 0.9607843137254901,
+        "hits": 269,
+        "misses": 3,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9111519607843137,
+        "reward": 0.9111519607843137,
+        "hits": 266,
+        "misses": 6,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9515931372549021,
+        "reward": 0.9515931372549021,
+        "hits": 268,
+        "misses": 4,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9754901960784313,
+        "reward": 0.9754901960784313,
+        "hits": 270,
+        "misses": 2,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9926470588235294,
+        "reward": 0.9926470588235294,
+        "hits": 272,
+        "misses": 0,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9522058823529411,
+        "reward": 0.9522058823529411,
+        "hits": 271,
+        "misses": 1,
+        "failed": false,
+        "evaluate": true
+      }
+    ]
+  },
+  "182b5d97f72c446409f325bbbf137034": {
+    "attempts": 3,
+    "history": [
+      {
+        "accuracy": 0.4166666666666667,
+        "reward": -0.07565972222222223,
+        "hits": 8,
+        "misses": 8,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.7526041666666666,
+        "reward": 0.7526041666666666,
+        "hits": 1490,
+        "misses": 46,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9632161458333334,
+        "reward": 0.9632161458333334,
+        "hits": 1507,
+        "misses": 29,
+        "failed": false,
+        "evaluate": true
+      }
+    ]
+  },
+  "4c3a493cb5559f173260fe591cb71bf9": {
+    "attempts": 4,
+    "history": [
+      {
+        "accuracy": 0.9869281045751633,
+        "reward": 0.9869281045751633,
+        "hits": 255,
+        "misses": 0,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.984313725490196,
+        "reward": 0.984313725490196,
+        "hits": 255,
+        "misses": 0,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.984313725490196,
+        "reward": 0.984313725490196,
+        "hits": 255,
+        "misses": 0,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.7947712418300653,
+        "reward": 0.7947712418300653,
+        "hits": 238,
+        "misses": 17,
+        "failed": false,
+        "evaluate": true
+      }
+    ]
+  },
+  "39d0187379cde80d46ca9b01e01ac422": {
+    "attempts": 1,
+    "history": [
+      {
+        "accuracy": 0.9859571322985957,
+        "reward": 0.9859571322985957,
+        "hits": 902,
+        "misses": 0,
+        "failed": false,
+        "evaluate": true
+      }
+    ]
+  },
+  "42a5bad14031e462b9903f4b17e3ef13": {
+    "attempts": 1,
+    "history": [
+      {
+        "accuracy": 0.9556962025316456,
+        "reward": 0.9556962025316456,
+        "hits": 1312,
+        "misses": 31,
+        "failed": false,
+        "evaluate": true
+      }
+    ]
+  },
+  "94963cad9cb7a4e9485557c8191678b0": {
+    "attempts": 1,
+    "history": [
+      {
+        "accuracy": 0.9555555555555555,
+        "reward": 0.9555555555555555,
+        "hits": 866,
+        "misses": 19,
+        "failed": false,
+        "evaluate": true
+      }
+    ]
+  },
+  "dc09dc9994e0d32de7b1a88f301962a6": {
+    "attempts": 2,
+    "history": [
+      {
+        "accuracy": 0.9544715447154473,
+        "reward": 0.7848250460405157,
+        "hits": 795,
+        "misses": 25,
+        "failed": true,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9627992633517496,
+        "reward": 0.9627992633517496,
+        "hits": 889,
+        "misses": 16,
+        "failed": false,
+        "evaluate": true
+      }
+    ]
+  },
+  "3c6f16b941c19be5c4616313eba25537": {
+    "attempts": 0,
+    "history": []
+  },
+  "03934a9f8d1997f49ca50e805e62099b": {
+    "attempts": 0,
+    "history": []
+  },
+  "0ec2f5d4a2c55b7231ba7db72f364b79": {
+    "attempts": 1,
+    "history": [
+      {
+        "accuracy": 0.9531435349940688,
+        "reward": 0.8731435349940688,
+        "hits": 555,
+        "misses": 7,
+        "failed": true,
+        "evaluate": true
+      }
+    ]
+  },
+  "7d939afa6ff9b166ffd58d6e9215771b": {
+    "attempts": 2,
+    "history": [
+      {
+        "accuracy": 0.9731993299832495,
+        "reward": 0.9731993299832495,
+        "hits": 396,
+        "misses": 2,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9681742043551088,
+        "reward": 0.9681742043551088,
+        "hits": 392,
+        "misses": 6,
+        "failed": false,
+        "evaluate": true
+      }
+    ]
+  },
+  "e4b74e06fc0ff917619eaff6217fde52": {
+    "attempts": 10,
+    "history": [
+      {
+        "accuracy": 0.9575238095238094,
+        "reward": 0.9575238095238094,
+        "hits": 852,
+        "misses": 23,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.944,
+        "reward": 0.944,
+        "hits": 848,
+        "misses": 27,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9447619047619048,
+        "reward": 0.9447619047619048,
+        "hits": 850,
+        "misses": 25,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9417142857142857,
+        "reward": 0.9417142857142857,
+        "hits": 842,
+        "misses": 33,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9476190476190477,
+        "reward": 0.9476190476190477,
+        "hits": 843,
+        "misses": 32,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.944952380952381,
+        "reward": 0.944952380952381,
+        "hits": 843,
+        "misses": 32,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9213333333333333,
+        "reward": 0.9213333333333333,
+        "hits": 838,
+        "misses": 37,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9424761904761905,
+        "reward": 0.9424761904761905,
+        "hits": 847,
+        "misses": 28,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9455238095238094,
+        "reward": 0.9455238095238094,
+        "hits": 844,
+        "misses": 31,
+        "failed": false,
+        "evaluate": true
+      },
+      {
+        "accuracy": 0.9531428571428572,
+        "reward": 0.9531428571428572,
+        "hits": 840,
+        "misses": 35,
+        "failed": false,
+        "evaluate": true
+      }
+    ]
+  },
+  "69b5eeaa4707be344b6f864ee4ad409c": {
+    "attempts": 0,
+    "history": []
+  },
+  "4bb08397985621046d5f8377882090d7": {
+    "attempts": 0,
+    "history": []
+  },
+  "0acbe0b69be0b178a49dbc3d4e55be0b": {
+    "attempts": 0,
+    "history": []
+  }
+}
